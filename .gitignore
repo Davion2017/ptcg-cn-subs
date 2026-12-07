@@ -16,3 +16,6 @@ data/chs/ptcg_chs_infos.json
 
 # 运行日志
 data/logs/
+
+# 频道扫描缓存（可重新抓，体积大）
+data/channels/

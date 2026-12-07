@@ -14,8 +14,8 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: ZH,{font},{zsize},{zcolor},&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,3.2,1.4,2,90,90,58,1
-Style: EN,{font},{esize},{ecolor},&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,2.6,1.2,2,90,90,26,1
+Style: ZH,{font},{zsize},{zcolor},&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,3.2,1.4,2,90,90,96,1
+Style: EN,{font},{esize},{ecolor},&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,2.6,1.2,2,90,90,60,1
 """
 
 
@@ -54,9 +54,11 @@ def build(video_id):
         en_text = e["text"].replace("\n", " ")
         if not zh_text.strip():
             zh_text = ""
+        # Order matters: libass stacks colliding lines by pushing the later
+        # event upwards, so emitting EN first leaves Chinese on top.
+        events.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},EN,,0,0,0,,{esc(en_text)}")
         if zh_text:
             events.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},ZH,,0,0,0,,{esc(zh_text)}")
-        events.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},EN,,0,0,0,,{esc(en_text)}")
 
     out = d / "bilingual.ass"
     out.write_text(header + "\n[Events]\n"
