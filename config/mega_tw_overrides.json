@@ -1,0 +1,6 @@
+{
+  "_note": "手工确认过的 简中 映射：英文名(或繁中名) -> 简中名。优先级高于 mega_tw_index.json 里的推测名，也视为 official=true。等简中正式发售后把确认结果填进来。",
+  "_example": {
+    "Mega Venusaur ex": "超级妙蛙花ex"
+  }
+}

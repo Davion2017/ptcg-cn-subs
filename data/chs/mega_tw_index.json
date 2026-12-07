@@ -1,0 +1,6486 @@
+{
+ "_note": "繁中名稱取自 asia.pokemon-card.com（官方）；chs 欄位為由繁中推算的简中推測名，简中正式發售前不可當官方名使用。",
+ "source": "https://asia.pokemon-card.com/tw/card-search/",
+ "generated_by": "bin/build_mega_tw_index.py",
+ "sets": {
+  "M1L": {
+   "product": "擴充包「超級勇氣」",
+   "count": 92
+  },
+  "M1S": {
+   "product": "擴充包「超級交響樂」",
+   "count": 92
+  },
+  "M2": {
+   "product": "擴充包「烈獄狂火X」",
+   "count": 116
+  }
+ },
+ "cards": {
+  "M1L-001": {
+   "tw": "妙蛙種子",
+   "set": "M1L",
+   "number": "001/063",
+   "en": "Bulbasaur",
+   "chs": "妙蛙种子",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-001",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "束縛"
+   ],
+   "moves_chs": [
+    "束缚"
+   ]
+  },
+  "M1L-002": {
+   "tw": "妙蛙草",
+   "set": "M1L",
+   "number": "002/063",
+   "en": "Ivysaur",
+   "chs": "妙蛙草",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-002",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 110,
+   "moves": [
+    "飛葉快刀"
+   ],
+   "moves_chs": [
+    "飞叶快刀"
+   ]
+  },
+  "M1L-003": {
+   "tw": "超級妙蛙花ex",
+   "set": "M1L",
+   "number": "003/063",
+   "en": "Mega Venusaur ex",
+   "chs": "超级妙蛙花ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-003",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 380,
+   "moves": [
+    "日光轉移",
+    "叢林拋擲"
+   ],
+   "moves_chs": [
+    "日光转移",
+    "丛林抛掷"
+   ]
+  },
+  "M1L-004": {
+   "tw": "蛋蛋",
+   "set": "M1L",
+   "number": "004/063",
+   "en": "Exeggcute",
+   "chs": "蛋蛋",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-004",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 60,
+   "moves": [
+    "果實盈滿"
+   ],
+   "moves_chs": [
+    "果实盈满"
+   ]
+  },
+  "M1L-005": {
+   "tw": "椰蛋樹",
+   "set": "M1L",
+   "number": "005/063",
+   "en": "Exeggutor",
+   "chs": "椰蛋树",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-005",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 140,
+   "moves": [
+    "防守壓制",
+    "木之重壓"
+   ],
+   "moves_chs": [
+    "防守压制",
+    "木之重压"
+   ]
+  },
+  "M1L-006": {
+   "tw": "時拉比",
+   "set": "M1L",
+   "number": "006/063",
+   "en": "Celebi",
+   "chs": "时拉比",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-012",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "時間輪轉",
+    "日光刀"
+   ],
+   "moves_chs": [
+    "时间轮转",
+    "日光刀"
+   ]
+  },
+  "M1L-007": {
+   "tw": "橡實果",
+   "set": "M1L",
+   "number": "007/063",
+   "en": "Seedot",
+   "chs": "橡实果",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-013",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 60,
+   "moves": [
+    "小憩",
+    "種子炸彈"
+   ],
+   "moves_chs": [
+    "小憩",
+    "种子炸弹"
+   ]
+  },
+  "M1L-008": {
+   "tw": "長鼻葉",
+   "set": "M1L",
+   "number": "008/063",
+   "en": "Nuzleaf",
+   "chs": "长鼻叶",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-014",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 100,
+   "moves": [
+    "拍擊",
+    "踢倒"
+   ],
+   "moves_chs": [
+    "拍击",
+    "踢倒"
+   ]
+  },
+  "M1L-009": {
+   "tw": "狡猾天狗",
+   "set": "M1L",
+   "number": "009/063",
+   "en": "Shiftry",
+   "chs": "狡猾天狗",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-015",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 160,
+   "moves": [
+    "陣風返",
+    "蠱惑"
+   ],
+   "moves_chs": [
+    "阵风返",
+    "蛊惑"
+   ]
+  },
+  "M1L-010": {
+   "tw": "六尾",
+   "set": "M1L",
+   "number": "010/063",
+   "en": "Vulpix",
+   "chs": "六尾",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-019",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "踩",
+    "烈焰"
+   ],
+   "moves_chs": [
+    "踩",
+    "烈焰"
+   ]
+  },
+  "M1L-011": {
+   "tw": "九尾",
+   "set": "M1L",
+   "number": "011/063",
+   "en": "Ninetales",
+   "chs": "九尾",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-020",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 120,
+   "moves": [
+    "靈怪變化",
+    "烈焰"
+   ],
+   "moves_chs": [
+    "灵怪变化",
+    "烈焰"
+   ]
+  },
+  "M1L-012": {
+   "tw": "呆火駝",
+   "set": "M1L",
+   "number": "012/063",
+   "en": "Numel",
+   "chs": "呆火驼",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-021",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "呼朋引伴",
+    "火焰"
+   ],
+   "moves_chs": [
+    "呼朋引伴",
+    "火焰"
+   ]
+  },
+  "M1L-013": {
+   "tw": "超級噴火駝ex",
+   "set": "M1L",
+   "number": "013/063",
+   "en": "Mega Camerupt ex",
+   "chs": "超级喷火驼ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-022",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 340,
+   "moves": [
+    "炙燒",
+    "火山流星"
+   ],
+   "moves_chs": [
+    "炙烧",
+    "火山流星"
+   ]
+  },
+  "M1L-014": {
+   "tw": "波爾凱尼恩",
+   "set": "M1L",
+   "number": "014/063",
+   "en": "Volcanion",
+   "chs": "波尔凯尼恩",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-025",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 130,
+   "moves": [
+    "灼熱",
+    "逆火"
+   ],
+   "moves_chs": [
+    "灼热",
+    "逆火"
+   ]
+  },
+  "M1L-015": {
+   "tw": "炎兔兒",
+   "set": "M1L",
+   "number": "015/063",
+   "en": "Scorbunny",
+   "chs": "炎兔儿",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-026",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "踹"
+   ],
+   "moves_chs": [
+    "踹"
+   ]
+  },
+  "M1L-016": {
+   "tw": "騰蹴小將",
+   "set": "M1L",
+   "number": "016/063",
+   "en": "Raboot",
+   "chs": "腾蹴小将",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-027",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 100,
+   "moves": [
+    "跳踢"
+   ],
+   "moves_chs": [
+    "跳踢"
+   ]
+  },
+  "M1L-017": {
+   "tw": "閃焰王牌",
+   "set": "M1L",
+   "number": "017/063",
+   "en": "Cinderace",
+   "chs": "闪焰王牌",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-028",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 160,
+   "moves": [
+    "瞬間爆發力",
+    "閃焰渦輪"
+   ],
+   "moves_chs": [
+    "瞬间爆发力",
+    "闪焰涡轮"
+   ]
+  },
+  "M1L-018": {
+   "tw": "龍蝦小兵",
+   "set": "M1L",
+   "number": "018/063",
+   "en": "Corphish",
+   "chs": "龙虾小兵",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-033",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "夾住",
+    "猛撞"
+   ],
+   "moves_chs": [
+    "夹住",
+    "猛撞"
+   ]
+  },
+  "M1L-019": {
+   "tw": "索財靈",
+   "set": "M1L",
+   "number": "019/063",
+   "en": "Gimmighoul",
+   "chs": "索财灵",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-067",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "巴掌"
+   ],
+   "moves_chs": [
+    "巴掌"
+   ]
+  },
+  "M1L-020": {
+   "tw": "穿山鼠",
+   "set": "M1L",
+   "number": "020/063",
+   "en": "Sandshrew",
+   "chs": "穿山鼠",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-068",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "豎爪",
+    "擲泥"
+   ],
+   "moves_chs": [
+    "竖爪",
+    "掷泥"
+   ]
+  },
+  "M1L-021": {
+   "tw": "穿山王",
+   "set": "M1L",
+   "number": "021/063",
+   "en": "Sandslash",
+   "chs": "穿山王",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-069",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 120,
+   "moves": [
+    "潑沙",
+    "泥巴射擊"
+   ],
+   "moves_chs": [
+    "泼沙",
+    "泥巴射击"
+   ]
+  },
+  "M1L-022": {
+   "tw": "大岩蛇",
+   "set": "M1L",
+   "number": "022/063",
+   "en": "Onix",
+   "chs": "大岩蛇",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-070",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 120,
+   "moves": [
+    "綁緊",
+    "怪力"
+   ],
+   "moves_chs": [
+    "绑紧",
+    "怪力"
+   ]
+  },
+  "M1L-023": {
+   "tw": "無畏小子",
+   "set": "M1L",
+   "number": "023/063",
+   "en": "Tyrogue",
+   "chs": "无畏小子",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-071",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 30,
+   "moves": [
+    "叩叩打擊"
+   ],
+   "moves_chs": [
+    "叩叩打击"
+   ]
+  },
+  "M1L-024": {
+   "tw": "幕下力士",
+   "set": "M1L",
+   "number": "024/063",
+   "en": "Makuhita",
+   "chs": "幕下力士",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-072",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "推擊",
+    "正面對決"
+   ],
+   "moves_chs": [
+    "推击",
+    "正面对决"
+   ]
+  },
+  "M1L-025": {
+   "tw": "鐵掌力士",
+   "set": "M1L",
+   "number": "025/063",
+   "en": "Hariyama",
+   "chs": "铁掌力士",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-073",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 150,
+   "moves": [
+    "大力捕捉器",
+    "狂野壓制"
+   ],
+   "moves_chs": [
+    "大力捕捉器",
+    "狂野压制"
+   ]
+  },
+  "M1L-026": {
+   "tw": "月石",
+   "set": "M1L",
+   "number": "026/063",
+   "en": "Lunatone",
+   "chs": "月石",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-074",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 110,
+   "moves": [
+    "月光循環",
+    "力量寶石"
+   ],
+   "moves_chs": [
+    "月光循环",
+    "力量宝石"
+   ]
+  },
+  "M1L-027": {
+   "tw": "太陽岩",
+   "set": "M1L",
+   "number": "027/063",
+   "en": "Solrock",
+   "chs": "太阳岩",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-075",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 110,
+   "moves": [
+    "宇宙光束"
+   ],
+   "moves_chs": [
+    "宇宙光束"
+   ]
+  },
+  "M1L-028": {
+   "tw": "利歐路",
+   "set": "M1L",
+   "number": "028/063",
+   "en": "Riolu",
+   "chs": "利欧路",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-076",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "加速突刺"
+   ],
+   "moves_chs": [
+    "加速突刺"
+   ]
+  },
+  "M1L-029": {
+   "tw": "超級路卡利歐ex",
+   "set": "M1L",
+   "number": "029/063",
+   "en": "Mega Lucario ex",
+   "chs": "超级路卡利欧ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-077",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 340,
+   "moves": [
+    "波動突刺",
+    "超級勇氣"
+   ],
+   "moves_chs": [
+    "波动突刺",
+    "超级勇气"
+   ]
+  },
+  "M1L-030": {
+   "tw": "不良蛙",
+   "set": "M1L",
+   "number": "030/063",
+   "en": "Croagunk",
+   "chs": "不良蛙",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-078",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "掌擊"
+   ],
+   "moves_chs": [
+    "掌击"
+   ]
+  },
+  "M1L-031": {
+   "tw": "毒骷蛙",
+   "set": "M1L",
+   "number": "031/063",
+   "en": "Toxicroak",
+   "chs": "毒骷蛙",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-079",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 130,
+   "moves": [
+    "突擊"
+   ],
+   "moves_chs": [
+    "突击"
+   ]
+  },
+  "M1L-032": {
+   "tw": "瑪夏多",
+   "set": "M1L",
+   "number": "032/063",
+   "en": "Marshadow",
+   "chs": "玛夏多",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-080",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 90,
+   "moves": [
+    "暗影側踢"
+   ],
+   "moves_chs": [
+    "暗影侧踢"
+   ]
+  },
+  "M1L-033": {
+   "tw": "巨石丁",
+   "set": "M1L",
+   "number": "033/063",
+   "en": "Stonjourner",
+   "chs": "巨石丁",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-081",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 130,
+   "moves": [
+    "岩石踢",
+    "潛力"
+   ],
+   "moves_chs": [
+    "岩石踢",
+    "潜力"
+   ]
+  },
+  "M1L-034": {
+   "tw": "鹽石寶",
+   "set": "M1L",
+   "number": "034/063",
+   "en": "Nacli",
+   "chs": "盐石宝",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-082",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "衝撞"
+   ],
+   "moves_chs": [
+    "冲撞"
+   ]
+  },
+  "M1L-035": {
+   "tw": "鹽石壘",
+   "set": "M1L",
+   "number": "035/063",
+   "en": "Naclstack",
+   "chs": "盐石垒",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-083",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 110,
+   "moves": [
+    "岩石投擲"
+   ],
+   "moves_chs": [
+    "岩石投掷"
+   ]
+  },
+  "M1L-036": {
+   "tw": "鹽石巨靈",
+   "set": "M1L",
+   "number": "036/063",
+   "en": "Garganacl",
+   "chs": "盐石巨灵",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-084",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 180,
+   "moves": [
+    "力之鹽",
+    "頭突"
+   ],
+   "moves_chs": [
+    "力之盐",
+    "头突"
+   ]
+  },
+  "M1L-037": {
+   "tw": "鐵螯龍蝦",
+   "set": "M1L",
+   "number": "037/063",
+   "en": "Crawdaunt",
+   "chs": "铁螯龙虾",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-085",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 130,
+   "moves": [
+    "夾住",
+    "反撲剪"
+   ],
+   "moves_chs": [
+    "夹住",
+    "反扑剪"
+   ]
+  },
+  "M1L-038": {
+   "tw": "超級阿勃梭魯ex",
+   "set": "M1L",
+   "number": "038/063",
+   "en": "Mega Absol ex",
+   "chs": "超级阿勃梭鲁ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-086",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 280,
+   "moves": [
+    "死亡終局",
+    "惡之鉤爪"
+   ],
+   "moves_chs": [
+    "死亡终局",
+    "恶之钩爪"
+   ]
+  },
+  "M1L-039": {
+   "tw": "花岩怪",
+   "set": "M1L",
+   "number": "039/063",
+   "en": "Spiritomb",
+   "chs": "花岩怪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-087",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "怨恨旋渦",
+    "崩山"
+   ],
+   "moves_chs": [
+    "怨恨旋涡",
+    "崩山"
+   ]
+  },
+  "M1L-040": {
+   "tw": "伊裴爾塔爾",
+   "set": "M1L",
+   "number": "040/063",
+   "en": "Yveltal",
+   "chs": "伊裴尔塔尔",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-088",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 110,
+   "moves": [
+    "緊抓",
+    "黑暗羽毛"
+   ],
+   "moves_chs": [
+    "紧抓",
+    "黑暗羽毛"
+   ]
+  },
+  "M1L-041": {
+   "tw": "偷兒狐",
+   "set": "M1L",
+   "number": "041/063",
+   "en": "Nickit",
+   "chs": "狡小狐",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-089",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "暗之牙"
+   ],
+   "moves_chs": [
+    "暗之牙"
+   ]
+  },
+  "M1L-042": {
+   "tw": "狐大盜",
+   "set": "M1L",
+   "number": "042/063",
+   "en": "Thievul",
+   "chs": "猾大狐",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-090",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 120,
+   "moves": [
+    "貪慾狩獵",
+    "漆黑之牙"
+   ],
+   "moves_chs": [
+    "贪欲狩猎",
+    "漆黑之牙"
+   ]
+  },
+  "M1L-043": {
+   "tw": "滋汁鼴",
+   "set": "M1L",
+   "number": "043/063",
+   "en": "Shroodle",
+   "chs": "滋汁鼹",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-091",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 60,
+   "moves": [
+    "毒擊"
+   ],
+   "moves_chs": [
+    "毒击"
+   ]
+  },
+  "M1L-044": {
+   "tw": "塗標客",
+   "set": "M1L",
+   "number": "044/063",
+   "en": "Grafaiai",
+   "chs": "涂标客",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-092",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 100,
+   "moves": [
+    "奇跡作畫"
+   ],
+   "moves_chs": [
+    "奇迹作画"
+   ]
+  },
+  "M1L-045": {
+   "tw": "大鋼蛇",
+   "set": "M1L",
+   "number": "045/063",
+   "en": "Steelix",
+   "chs": "大钢蛇",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-093",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 200,
+   "moves": [
+    "歡迎之尾",
+    "火箭頭錘"
+   ],
+   "moves_chs": [
+    "欢迎之尾",
+    "火箭头锤"
+   ]
+  },
+  "M1L-046": {
+   "tw": "超級大嘴娃ex",
+   "set": "M1L",
+   "number": "046/063",
+   "en": "Mega Mawile ex",
+   "chs": "超级大嘴娃ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-094",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 270,
+   "moves": [
+    "貪心",
+    "大啃咬"
+   ],
+   "moves_chs": [
+    "贪心",
+    "大啃咬"
+   ]
+  },
+  "M1L-047": {
+   "tw": "帝牙盧卡",
+   "set": "M1L",
+   "number": "047/063",
+   "en": "Dialga",
+   "chs": "帝牙卢卡",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-095",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 140,
+   "moves": [
+    "光束",
+    "時間爆炸"
+   ],
+   "moves_chs": [
+    "光束",
+    "时间爆炸"
+   ]
+  },
+  "M1L-048": {
+   "tw": "小鍛匠",
+   "set": "M1L",
+   "number": "048/063",
+   "en": "Tinkatink",
+   "chs": "小锻匠",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-096",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "敲擊"
+   ],
+   "moves_chs": [
+    "敲击"
+   ]
+  },
+  "M1L-049": {
+   "tw": "巧鍛匠",
+   "set": "M1L",
+   "number": "049/063",
+   "en": "Tinkatuff",
+   "chs": "巧锻匠",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-097",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 90,
+   "moves": [
+    "臨場之錘",
+    "打擊"
+   ],
+   "moves_chs": [
+    "临场之锤",
+    "打击"
+   ]
+  },
+  "M1L-050": {
+   "tw": "巨鍛匠",
+   "set": "M1L",
+   "number": "050/063",
+   "en": "Tinkaton",
+   "chs": "巨锻匠",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-098",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 160,
+   "moves": [
+    "大橫掃"
+   ],
+   "moves_chs": [
+    "大横扫"
+   ]
+  },
+  "M1L-051": {
+   "tw": "賽富豪",
+   "set": "M1L",
+   "number": "051/063",
+   "en": "Gholdengo",
+   "chs": "赛富豪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-099",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 130,
+   "moves": [
+    "抓到飽",
+    "高速攻擊"
+   ],
+   "moves_chs": [
+    "抓到饱",
+    "高速攻击"
+   ]
+  },
+  "M1L-052": {
+   "tw": "烈雀",
+   "set": "M1L",
+   "number": "052/063",
+   "en": "Spearow",
+   "chs": "烈雀",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-102",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 60,
+   "moves": [
+    "啄食"
+   ],
+   "moves_chs": [
+    "啄食"
+   ]
+  },
+  "M1L-053": {
+   "tw": "大嘴雀",
+   "set": "M1L",
+   "number": "053/063",
+   "en": "Fearow",
+   "chs": "大嘴雀",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-103",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 100,
+   "moves": [
+    "機關槍鑽"
+   ],
+   "moves_chs": [
+    "机关枪钻"
+   ]
+  },
+  "M1L-054": {
+   "tw": "大奶罐",
+   "set": "M1L",
+   "number": "054/063",
+   "en": "Miltank",
+   "chs": "大奶罐",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-106",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 120,
+   "moves": [
+    "飽腹鮮奶",
+    "撞擊"
+   ],
+   "moves_chs": [
+    "饱腹鲜奶",
+    "撞击"
+   ]
+  },
+  "M1L-055": {
+   "tw": "貓鼬少",
+   "set": "M1L",
+   "number": "055/063",
+   "en": "Yungoos",
+   "chs": "猫鼬少",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-109",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "呼喚",
+    "咬"
+   ],
+   "moves_chs": [
+    "呼唤",
+    "咬"
+   ]
+  },
+  "M1L-056": {
+   "tw": "貓鼬探長",
+   "set": "M1L",
+   "number": "056/063",
+   "en": "Gumshoos",
+   "chs": "猫鼬探长",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-110",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 100,
+   "moves": [
+    "蒐證",
+    "咬住"
+   ],
+   "moves_chs": [
+    "搜证",
+    "咬住"
+   ]
+  },
+  "M1L-057": {
+   "tw": "鐵之防禦強化",
+   "set": "M1L",
+   "number": "057/063",
+   "en": "Iron Defender",
+   "chs": "铁之防御强化",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-118",
+   "match": "art+8",
+   "category": "物品卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-058": {
+   "tw": "力量蛋白飲",
+   "set": "M1L",
+   "number": "058/063",
+   "en": "Premium Power Pro",
+   "chs": "力量蛋白饮",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-124",
+   "match": "art+5",
+   "category": "物品卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-059": {
+   "tw": "戰鬥鑼",
+   "set": "M1L",
+   "number": "059/063",
+   "en": "Fighting Gong",
+   "chs": "战斗锣",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-116",
+   "match": "art+8",
+   "category": "物品卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-060": {
+   "tw": "除蟲噴霧",
+   "set": "M1L",
+   "number": "060/063",
+   "en": "Repel",
+   "chs": "除虫喷雾",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-126",
+   "match": "art+5",
+   "category": "物品卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-061": {
+   "tw": "馬志士的交易",
+   "set": "M1L",
+   "number": "061/063",
+   "en": "Lt. Surge's Bargain",
+   "chs": "马志士的交易",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-120",
+   "match": "art+5",
+   "category": "支援者卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-062": {
+   "tw": "莉莉艾的決意",
+   "set": "M1L",
+   "number": "062/063",
+   "en": "Lillie's Determination",
+   "chs": "莉莉艾的决意",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-119",
+   "match": "art+7",
+   "category": "支援者卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-063": {
+   "tw": "險惡廢墟",
+   "set": "M1L",
+   "number": "063/063",
+   "en": "Risky Ruins",
+   "chs": "险恶废墟",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-127",
+   "match": "art+8",
+   "category": "競技場卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-064": {
+   "tw": "妙蛙種子",
+   "set": "M1L",
+   "number": "064/063",
+   "en": "Bulbasaur",
+   "chs": "妙蛙种子",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-001",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "束縛"
+   ],
+   "moves_chs": [
+    "束缚"
+   ]
+  },
+  "M1L-065": {
+   "tw": "妙蛙草",
+   "set": "M1L",
+   "number": "065/063",
+   "en": "Ivysaur",
+   "chs": "妙蛙草",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-002",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 110,
+   "moves": [
+    "飛葉快刀"
+   ],
+   "moves_chs": [
+    "飞叶快刀"
+   ]
+  },
+  "M1L-066": {
+   "tw": "椰蛋樹",
+   "set": "M1L",
+   "number": "066/063",
+   "en": "Exeggutor",
+   "chs": "椰蛋树",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-005",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 140,
+   "moves": [
+    "防守壓制",
+    "木之重壓"
+   ],
+   "moves_chs": [
+    "防守压制",
+    "木之重压"
+   ]
+  },
+  "M1L-067": {
+   "tw": "六尾",
+   "set": "M1L",
+   "number": "067/063",
+   "en": "Vulpix",
+   "chs": "六尾",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-019",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 70,
+   "moves": [
+    "踩",
+    "烈焰"
+   ],
+   "moves_chs": [
+    "踩",
+    "烈焰"
+   ]
+  },
+  "M1L-068": {
+   "tw": "利歐路",
+   "set": "M1L",
+   "number": "068/063",
+   "en": "Riolu",
+   "chs": "利欧路",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-076",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "加速突刺"
+   ],
+   "moves_chs": [
+    "加速突刺"
+   ]
+  },
+  "M1L-069": {
+   "tw": "瑪夏多",
+   "set": "M1L",
+   "number": "069/063",
+   "en": "Marshadow",
+   "chs": "玛夏多",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-080",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 90,
+   "moves": [
+    "暗影側踢"
+   ],
+   "moves_chs": [
+    "暗影侧踢"
+   ]
+  },
+  "M1L-070": {
+   "tw": "鹽石巨靈",
+   "set": "M1L",
+   "number": "070/063",
+   "en": "Garganacl",
+   "chs": "盐石巨灵",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-084",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 180,
+   "moves": [
+    "力之鹽",
+    "頭突"
+   ],
+   "moves_chs": [
+    "力之盐",
+    "头突"
+   ]
+  },
+  "M1L-071": {
+   "tw": "花岩怪",
+   "set": "M1L",
+   "number": "071/063",
+   "en": "Spiritomb",
+   "chs": "花岩怪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-087",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 80,
+   "moves": [
+    "怨恨旋渦",
+    "崩山"
+   ],
+   "moves_chs": [
+    "怨恨旋涡",
+    "崩山"
+   ]
+  },
+  "M1L-072": {
+   "tw": "滋汁鼴",
+   "set": "M1L",
+   "number": "072/063",
+   "en": "Shroodle",
+   "chs": "滋汁鼹",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-091",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 60,
+   "moves": [
+    "毒擊"
+   ],
+   "moves_chs": [
+    "毒击"
+   ]
+  },
+  "M1L-073": {
+   "tw": "大鋼蛇",
+   "set": "M1L",
+   "number": "073/063",
+   "en": "Steelix",
+   "chs": "大钢蛇",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-093",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 200,
+   "moves": [
+    "歡迎之尾",
+    "火箭頭錘"
+   ],
+   "moves_chs": [
+    "欢迎之尾",
+    "火箭头锤"
+   ]
+  },
+  "M1L-074": {
+   "tw": "烈雀",
+   "set": "M1L",
+   "number": "074/063",
+   "en": "Spearow",
+   "chs": "烈雀",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-102",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 60,
+   "moves": [
+    "啄食"
+   ],
+   "moves_chs": [
+    "啄食"
+   ]
+  },
+  "M1L-075": {
+   "tw": "貓鼬探長",
+   "set": "M1L",
+   "number": "075/063",
+   "en": "Gumshoos",
+   "chs": "猫鼬探长",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-110",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 100,
+   "moves": [
+    "蒐證",
+    "咬住"
+   ],
+   "moves_chs": [
+    "搜证",
+    "咬住"
+   ]
+  },
+  "M1L-076": {
+   "tw": "超級妙蛙花ex",
+   "set": "M1L",
+   "number": "076/063",
+   "en": "Mega Venusaur ex",
+   "chs": "超级妙蛙花ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-003",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 380,
+   "moves": [
+    "日光轉移",
+    "叢林拋擲"
+   ],
+   "moves_chs": [
+    "日光转移",
+    "丛林抛掷"
+   ]
+  },
+  "M1L-077": {
+   "tw": "超級噴火駝ex",
+   "set": "M1L",
+   "number": "077/063",
+   "en": "Mega Camerupt ex",
+   "chs": "超级喷火驼ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-022",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 340,
+   "moves": [
+    "炙燒",
+    "火山流星"
+   ],
+   "moves_chs": [
+    "炙烧",
+    "火山流星"
+   ]
+  },
+  "M1L-078": {
+   "tw": "超級路卡利歐ex",
+   "set": "M1L",
+   "number": "078/063",
+   "en": "Mega Lucario ex",
+   "chs": "超级路卡利欧ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-077",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 340,
+   "moves": [
+    "波動突刺",
+    "超級勇氣"
+   ],
+   "moves_chs": [
+    "波动突刺",
+    "超级勇气"
+   ]
+  },
+  "M1L-079": {
+   "tw": "超級阿勃梭魯ex",
+   "set": "M1L",
+   "number": "079/063",
+   "en": "Mega Absol ex",
+   "chs": "超级阿勃梭鲁ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-086",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 280,
+   "moves": [
+    "死亡終局",
+    "惡之鉤爪"
+   ],
+   "moves_chs": [
+    "死亡终局",
+    "恶之钩爪"
+   ]
+  },
+  "M1L-080": {
+   "tw": "超級大嘴娃ex",
+   "set": "M1L",
+   "number": "080/063",
+   "en": "Mega Mawile ex",
+   "chs": "超级大嘴娃ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-094",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 270,
+   "moves": [
+    "貪心",
+    "大啃咬"
+   ],
+   "moves_chs": [
+    "贪心",
+    "大啃咬"
+   ]
+  },
+  "M1L-081": {
+   "tw": "力量蛋白飲",
+   "set": "M1L",
+   "number": "081/063",
+   "en": "Premium Power Pro",
+   "chs": "力量蛋白饮",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-174",
+   "match": "art+23",
+   "category": "物品卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-082": {
+   "tw": "戰鬥鑼",
+   "set": "M1L",
+   "number": "082/063",
+   "en": "Fighting Gong",
+   "chs": "战斗锣",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-168",
+   "match": "art+48",
+   "category": "物品卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-083": {
+   "tw": "夜間擔架",
+   "set": "M1L",
+   "number": "083/063",
+   "en": "Night Stretcher",
+   "chs": "夜间担架",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-173",
+   "match": "art+9",
+   "category": "物品卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-084": {
+   "tw": "氣球",
+   "set": "M1L",
+   "number": "084/063",
+   "en": "Air Balloon",
+   "chs": "气球",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-166",
+   "match": "art+31",
+   "category": "寶可夢道具",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-085": {
+   "tw": "馬志士的交易",
+   "set": "M1L",
+   "number": "085/063",
+   "en": "Lt. Surge's Bargain",
+   "chs": "马志士的交易",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-170",
+   "match": "art+14",
+   "category": "支援者卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-086": {
+   "tw": "莉莉艾的決意",
+   "set": "M1L",
+   "number": "086/063",
+   "en": "Lillie's Determination",
+   "chs": "莉莉艾的决意",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-169",
+   "match": "art+52",
+   "category": "支援者卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-087": {
+   "tw": "超級妙蛙花ex",
+   "set": "M1L",
+   "number": "087/063",
+   "en": "Mega Venusaur ex",
+   "chs": "超级妙蛙花ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-003",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 380,
+   "moves": [
+    "日光轉移",
+    "叢林拋擲"
+   ],
+   "moves_chs": [
+    "日光转移",
+    "丛林抛掷"
+   ]
+  },
+  "M1L-088": {
+   "tw": "超級路卡利歐ex",
+   "set": "M1L",
+   "number": "088/063",
+   "en": "Mega Lucario ex",
+   "chs": "超级路卡利欧ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-077",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 340,
+   "moves": [
+    "波動突刺",
+    "超級勇氣"
+   ],
+   "moves_chs": [
+    "波动突刺",
+    "超级勇气"
+   ]
+  },
+  "M1L-089": {
+   "tw": "超級阿勃梭魯ex",
+   "set": "M1L",
+   "number": "089/063",
+   "en": "Mega Absol ex",
+   "chs": "超级阿勃梭鲁ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-086",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 280,
+   "moves": [
+    "死亡終局",
+    "惡之鉤爪"
+   ],
+   "moves_chs": [
+    "死亡终局",
+    "恶之钩爪"
+   ]
+  },
+  "M1L-090": {
+   "tw": "馬志士的交易",
+   "set": "M1L",
+   "number": "090/063",
+   "en": "Lt. Surge's Bargain",
+   "chs": "马志士的交易",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-185",
+   "match": "art+30",
+   "category": "支援者卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-091": {
+   "tw": "莉莉艾的決意",
+   "set": "M1L",
+   "number": "091/063",
+   "en": "Lillie's Determination",
+   "chs": "莉莉艾的决意",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-184",
+   "match": "art+45",
+   "category": "支援者卡",
+   "product": "擴充包「超級勇氣」"
+  },
+  "M1L-092": {
+   "tw": "超級路卡利歐ex",
+   "set": "M1L",
+   "number": "092/063",
+   "en": "Mega Lucario ex",
+   "chs": "超级路卡利欧ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-077",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級勇氣」",
+   "hp": 340,
+   "moves": [
+    "波動突刺",
+    "超級勇氣"
+   ],
+   "moves_chs": [
+    "波动突刺",
+    "超级勇气"
+   ]
+  },
+  "M1S-001": {
+   "tw": "蔓藤怪",
+   "set": "M1S",
+   "number": "001/063",
+   "en": "Tangela",
+   "chs": "蔓藤怪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-006",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 80,
+   "moves": [
+    "毒粉",
+    "鉤住"
+   ],
+   "moves_chs": [
+    "毒粉",
+    "钩住"
+   ]
+  },
+  "M1S-002": {
+   "tw": "巨蔓藤",
+   "set": "M1S",
+   "number": "002/063",
+   "en": "Tangrowth",
+   "chs": "巨蔓藤",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-007",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 150,
+   "moves": [
+    "吸取",
+    "肌力鞭打"
+   ],
+   "moves_chs": [
+    "吸取",
+    "肌力鞭打"
+   ]
+  },
+  "M1S-003": {
+   "tw": "菊草葉",
+   "set": "M1S",
+   "number": "003/063",
+   "en": "Chikorita",
+   "chs": "菊草叶",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-008",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "飛葉快刀"
+   ],
+   "moves_chs": [
+    "飞叶快刀"
+   ]
+  },
+  "M1S-004": {
+   "tw": "月桂葉",
+   "set": "M1S",
+   "number": "004/063",
+   "en": "Bayleef",
+   "chs": "月桂叶",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-009",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 110,
+   "moves": [
+    "推倒"
+   ],
+   "moves_chs": [
+    "推倒"
+   ]
+  },
+  "M1S-005": {
+   "tw": "大竺葵",
+   "set": "M1S",
+   "number": "005/063",
+   "en": "Meganium",
+   "chs": "大竺葵",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-010",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 160,
+   "moves": [
+    "繁茂",
+    "日光束"
+   ],
+   "moves_chs": [
+    "繁茂",
+    "日光束"
+   ]
+  },
+  "M1S-006": {
+   "tw": "壺壺",
+   "set": "M1S",
+   "number": "006/063",
+   "en": "Shuckle",
+   "chs": "壶壶",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-011",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 80,
+   "moves": [
+    "發酵果汁",
+    "滾動"
+   ],
+   "moves_chs": [
+    "发酵果汁",
+    "滚动"
+   ]
+  },
+  "M1S-007": {
+   "tw": "土居忍士",
+   "set": "M1S",
+   "number": "007/063",
+   "en": "Nincada",
+   "chs": "土居忍士",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-016",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 50,
+   "moves": [
+    "抓"
+   ],
+   "moves_chs": [
+    "抓"
+   ]
+  },
+  "M1S-008": {
+   "tw": "鐵面忍者",
+   "set": "M1S",
+   "number": "008/063",
+   "en": "Ninjask",
+   "chs": "铁面忍者",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-017",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 80,
+   "moves": [
+    "脫殼",
+    "急速折返"
+   ],
+   "moves_chs": [
+    "脱壳",
+    "急速折返"
+   ]
+  },
+  "M1S-009": {
+   "tw": "破破舵輪",
+   "set": "M1S",
+   "number": "009/063",
+   "en": "Dhelmise",
+   "chs": "破破舵轮",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-018",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 120,
+   "moves": [
+    "大地能量"
+   ],
+   "moves_chs": [
+    "大地能量"
+   ]
+  },
+  "M1S-010": {
+   "tw": "小獅獅",
+   "set": "M1S",
+   "number": "010/063",
+   "en": "Litleo",
+   "chs": "小狮狮",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-023",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "火焰"
+   ],
+   "moves_chs": [
+    "火焰"
+   ]
+  },
+  "M1S-011": {
+   "tw": "火炎獅",
+   "set": "M1S",
+   "number": "011/063",
+   "en": "Pyroar",
+   "chs": "火炎狮",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-024",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 130,
+   "moves": [
+    "威嚇之牙",
+    "灼燒"
+   ],
+   "moves_chs": [
+    "威吓之牙",
+    "灼烧"
+   ]
+  },
+  "M1S-012": {
+   "tw": "燒火蚣",
+   "set": "M1S",
+   "number": "012/063",
+   "en": "Sizzlipede",
+   "chs": "烧火蚣",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-029",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 80,
+   "moves": [
+    "衝撞",
+    "烈焰"
+   ],
+   "moves_chs": [
+    "冲撞",
+    "烈焰"
+   ]
+  },
+  "M1S-013": {
+   "tw": "焚焰蚣",
+   "set": "M1S",
+   "number": "013/063",
+   "en": "Centiskorch",
+   "chs": "焚焰蚣",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-030",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 140,
+   "moves": [
+    "緊束粉碎",
+    "高溫爬蟲"
+   ],
+   "moves_chs": [
+    "紧束粉碎",
+    "高温爬虫"
+   ]
+  },
+  "M1S-014": {
+   "tw": "古玉魚",
+   "set": "M1S",
+   "number": "014/063",
+   "en": "Chi-Yu",
+   "chs": "古玉鱼",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-031",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 110,
+   "moves": [
+    "燒灼大地"
+   ],
+   "moves_chs": [
+    "烧灼大地"
+   ]
+  },
+  "M1S-015": {
+   "tw": "巨翅飛魚",
+   "set": "M1S",
+   "number": "015/063",
+   "en": "Mantine",
+   "chs": "巨翅飞鱼",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-032",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 110,
+   "moves": [
+    "呼朋引伴",
+    "攀瀑"
+   ],
+   "moves_chs": [
+    "呼朋引伴",
+    "攀瀑"
+   ]
+  },
+  "M1S-016": {
+   "tw": "蓋歐卡",
+   "set": "M1S",
+   "number": "016/063",
+   "en": "Kyogre",
+   "chs": "盖欧卡",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-034",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 150,
+   "moves": [
+    "逆流",
+    "漩渦波"
+   ],
+   "moves_chs": [
+    "逆流",
+    "漩涡波"
+   ]
+  },
+  "M1S-017": {
+   "tw": "雪笠怪",
+   "set": "M1S",
+   "number": "017/063",
+   "en": "Snover",
+   "chs": "雪笠怪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-035",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 90,
+   "moves": [
+    "敲擊",
+    "雪花冰"
+   ],
+   "moves_chs": [
+    "敲击",
+    "雪花冰"
+   ]
+  },
+  "M1S-018": {
+   "tw": "超級暴雪王ex",
+   "set": "M1S",
+   "number": "018/063",
+   "en": "Mega Abomasnow ex",
+   "chs": "超级暴雪王ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-036",
+   "match": "hp+type",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 350,
+   "moves": [
+    "山崩之錘",
+    "冰霜屏障"
+   ],
+   "moves_chs": [
+    "山崩之锤",
+    "冰霜屏障"
+   ]
+  },
+  "M1S-019": {
+   "tw": "鐵臂槍蝦",
+   "set": "M1S",
+   "number": "019/063",
+   "en": "Clauncher",
+   "chs": "铁臂枪虾",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-037",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 80,
+   "moves": [
+    "飛濺"
+   ],
+   "moves_chs": [
+    "飞溅"
+   ]
+  },
+  "M1S-020": {
+   "tw": "鋼炮臂蝦",
+   "set": "M1S",
+   "number": "020/063",
+   "en": "Clawitzer",
+   "chs": "钢炮臂虾",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-038",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 130,
+   "moves": [
+    "返回重載",
+    "水之發射器"
+   ],
+   "moves_chs": [
+    "返回重载",
+    "水之发射器"
+   ]
+  },
+  "M1S-021": {
+   "tw": "淚眼蜥",
+   "set": "M1S",
+   "number": "021/063",
+   "en": "Sobble",
+   "chs": "泪眼蜥",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-039",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "偷襲"
+   ],
+   "moves_chs": [
+    "偷袭"
+   ]
+  },
+  "M1S-022": {
+   "tw": "變澀蜥",
+   "set": "M1S",
+   "number": "022/063",
+   "en": "Drizzile",
+   "chs": "变涩蜥",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-040",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 100,
+   "moves": [
+    "二連撞"
+   ],
+   "moves_chs": [
+    "二连撞"
+   ]
+  },
+  "M1S-023": {
+   "tw": "千面避役",
+   "set": "M1S",
+   "number": "023/063",
+   "en": "Inteleon",
+   "chs": "千面避役",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-041",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 150,
+   "moves": [
+    "擊斃",
+    "水射擊"
+   ],
+   "moves_chs": [
+    "击毙",
+    "水射击"
+   ]
+  },
+  "M1S-024": {
+   "tw": "雪吞蟲",
+   "set": "M1S",
+   "number": "024/063",
+   "en": "Snom",
+   "chs": "雪吞虫",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-042",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 50,
+   "moves": [
+    "躲藏"
+   ],
+   "moves_chs": [
+    "躲藏"
+   ]
+  },
+  "M1S-025": {
+   "tw": "雪絨蛾",
+   "set": "M1S",
+   "number": "025/063",
+   "en": "Frosmoth",
+   "chs": "雪绒蛾",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-043",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 110,
+   "moves": [
+    "冰凍羽擊"
+   ],
+   "moves_chs": [
+    "冰冻羽击"
+   ]
+  },
+  "M1S-026": {
+   "tw": "冰砌鵝",
+   "set": "M1S",
+   "number": "026/063",
+   "en": "Eiscue",
+   "chs": "冰砌鹅",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-044",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 110,
+   "moves": [
+    "嚴寒頭錘",
+    "撞擊"
+   ],
+   "moves_chs": [
+    "严寒头锤",
+    "撞击"
+   ]
+  },
+  "M1S-027": {
+   "tw": "小磁怪",
+   "set": "M1S",
+   "number": "027/063",
+   "en": "Magnemite",
+   "chs": "小磁怪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-045",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "光束"
+   ],
+   "moves_chs": [
+    "光束"
+   ]
+  },
+  "M1S-028": {
+   "tw": "三合一磁怪",
+   "set": "M1S",
+   "number": "028/063",
+   "en": "Magneton",
+   "chs": "三合一磁怪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-046",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 90,
+   "moves": [
+    "電擊"
+   ],
+   "moves_chs": [
+    "电击"
+   ]
+  },
+  "M1S-029": {
+   "tw": "自爆磁怪",
+   "set": "M1S",
+   "number": "029/063",
+   "en": "Magnezone",
+   "chs": "自爆磁怪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-047",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 160,
+   "moves": [
+    "衝天電光",
+    "閃光伏特"
+   ],
+   "moves_chs": [
+    "冲天电光",
+    "闪光伏特"
+   ]
+  },
+  "M1S-030": {
+   "tw": "雷公",
+   "set": "M1S",
+   "number": "030/063",
+   "en": "Raikou",
+   "chs": "雷公",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-048",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 120,
+   "moves": [
+    "電氣墜落"
+   ],
+   "moves_chs": [
+    "电气坠落"
+   ]
+  },
+  "M1S-031": {
+   "tw": "落雷獸",
+   "set": "M1S",
+   "number": "031/063",
+   "en": "Electrike",
+   "chs": "落雷兽",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-049",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "電流攻擊"
+   ],
+   "moves_chs": [
+    "电流攻击"
+   ]
+  },
+  "M1S-032": {
+   "tw": "超級雷電獸ex",
+   "set": "M1S",
+   "number": "032/063",
+   "en": "Mega Manectric ex",
+   "chs": "超级雷电兽ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-050",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 330,
+   "moves": [
+    "閃光射線",
+    "狂暴噴射"
+   ],
+   "moves_chs": [
+    "闪光射线",
+    "狂暴喷射"
+   ]
+  },
+  "M1S-033": {
+   "tw": "帕奇利茲",
+   "set": "M1S",
+   "number": "033/063",
+   "en": "Pachirisu",
+   "chs": "帕奇利兹",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-051",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "麻痺門牙"
+   ],
+   "moves_chs": [
+    "麻痺门牙"
+   ]
+  },
+  "M1S-034": {
+   "tw": "傘電蜥",
+   "set": "M1S",
+   "number": "034/063",
+   "en": "Helioptile",
+   "chs": "伞电蜥",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-052",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "雙重抓"
+   ],
+   "moves_chs": [
+    "双重抓"
+   ]
+  },
+  "M1S-035": {
+   "tw": "光電傘蜥",
+   "set": "M1S",
+   "number": "035/063",
+   "en": "Heliolisk",
+   "chs": "光电伞蜥",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-053",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 120,
+   "moves": [
+    "閃光彈",
+    "伏特頭擊"
+   ],
+   "moves_chs": [
+    "闪光弹",
+    "伏特头击"
+   ]
+  },
+  "M1S-036": {
+   "tw": "凱西",
+   "set": "M1S",
+   "number": "036/063",
+   "en": "Abra",
+   "chs": "凯西",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-054",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 50,
+   "moves": [
+    "瞬間移動攻擊"
+   ],
+   "moves_chs": [
+    "瞬间移动攻击"
+   ]
+  },
+  "M1S-037": {
+   "tw": "勇基拉",
+   "set": "M1S",
+   "number": "037/063",
+   "en": "Kadabra",
+   "chs": "勇基拉",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-055",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 80,
+   "moves": [
+    "精神抽出",
+    "超念力"
+   ],
+   "moves_chs": [
+    "精神抽出",
+    "超念力"
+   ]
+  },
+  "M1S-038": {
+   "tw": "胡地",
+   "set": "M1S",
+   "number": "038/063",
+   "en": "Alakazam",
+   "chs": "胡地",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-056",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 140,
+   "moves": [
+    "精神抽出",
+    "手之力量"
+   ],
+   "moves_chs": [
+    "精神抽出",
+    "手之力量"
+   ]
+  },
+  "M1S-039": {
+   "tw": "迷唇姐",
+   "set": "M1S",
+   "number": "039/063",
+   "en": "Jynx",
+   "chs": "迷唇姐",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-057",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 110,
+   "moves": [
+    "精神強念"
+   ],
+   "moves_chs": [
+    "精神强念"
+   ]
+  },
+  "M1S-040": {
+   "tw": "拉魯拉絲",
+   "set": "M1S",
+   "number": "040/063",
+   "en": "Ralts",
+   "chs": "拉鲁拉丝",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-058",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "呼喚",
+    "頭錘"
+   ],
+   "moves_chs": [
+    "呼唤",
+    "头锤"
+   ]
+  },
+  "M1S-041": {
+   "tw": "奇魯莉安",
+   "set": "M1S",
+   "number": "041/063",
+   "en": "Kirlia",
+   "chs": "奇鲁莉安",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-059",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 100,
+   "moves": [
+    "呼喚信號",
+    "精神射擊"
+   ],
+   "moves_chs": [
+    "呼唤信号",
+    "精神射击"
+   ]
+  },
+  "M1S-042": {
+   "tw": "超級沙奈朵ex",
+   "set": "M1S",
+   "number": "042/063",
+   "en": "Mega Gardevoir ex",
+   "chs": "超级沙奈朵ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-060",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 360,
+   "moves": [
+    "盈溢祈願",
+    "超級交響樂"
+   ],
+   "moves_chs": [
+    "盈溢祈愿",
+    "超级交响乐"
+   ]
+  },
+  "M1S-043": {
+   "tw": "脫殼忍者",
+   "set": "M1S",
+   "number": "043/063",
+   "en": "Shedinja",
+   "chs": "脱壳忍者",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-061",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 60,
+   "moves": [
+    "脆弱蛻殼",
+    "傷害律動"
+   ],
+   "moves_chs": [
+    "脆弱蜕壳",
+    "伤害律动"
+   ]
+  },
+  "M1S-044": {
+   "tw": "跳跳豬",
+   "set": "M1S",
+   "number": "044/063",
+   "en": "Spoink",
+   "chs": "跳跳猪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-062",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "三重旋轉"
+   ],
+   "moves_chs": [
+    "三重旋转"
+   ]
+  },
+  "M1S-045": {
+   "tw": "噗噗豬",
+   "set": "M1S",
+   "number": "045/063",
+   "en": "Grumpig",
+   "chs": "噗噗猪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-063",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 120,
+   "moves": [
+    "能量舞步",
+    "‌念動彈"
+   ],
+   "moves_chs": [
+    "能量舞步",
+    "‌念动弹"
+   ]
+  },
+  "M1S-046": {
+   "tw": "哲爾尼亞斯",
+   "set": "M1S",
+   "number": "046/063",
+   "en": "Xerneas",
+   "chs": "哲尔尼亚斯",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-064",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 120,
+   "moves": [
+    "大地之門",
+    "光明角擊"
+   ],
+   "moves_chs": [
+    "大地之门",
+    "光明角击"
+   ]
+  },
+  "M1S-047": {
+   "tw": "墓仔狗",
+   "set": "M1S",
+   "number": "047/063",
+   "en": "Greavard",
+   "chs": "墓仔狗",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-065",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 80,
+   "moves": [
+    "踩",
+    "猛撞"
+   ],
+   "moves_chs": [
+    "踩",
+    "猛撞"
+   ]
+  },
+  "M1S-048": {
+   "tw": "墓揚犬",
+   "set": "M1S",
+   "number": "048/063",
+   "en": "Houndstone",
+   "chs": "墓扬犬",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-066",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 140,
+   "moves": [
+    "恐怖啃咬",
+    "頭突"
+   ],
+   "moves_chs": [
+    "恐怖啃咬",
+    "头突"
+   ]
+  },
+  "M1S-049": {
+   "tw": "超級拉帝亞斯ex",
+   "set": "M1S",
+   "number": "049/063",
+   "en": "Mega Latias ex",
+   "chs": "超级拉帝亚斯ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-100",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 280,
+   "moves": [
+    "狡兔三窟",
+    "幻想脈衝"
+   ],
+   "moves_chs": [
+    "狡兔三窟",
+    "幻想脉冲"
+   ]
+  },
+  "M1S-050": {
+   "tw": "拉帝歐斯",
+   "set": "M1S",
+   "number": "050/063",
+   "en": "Latios",
+   "chs": "拉帝欧斯",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-101",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 130,
+   "moves": [
+    "潔淨支援",
+    "龍爪"
+   ],
+   "moves_chs": [
+    "洁净支援",
+    "龙爪"
+   ]
+  },
+  "M1S-051": {
+   "tw": "超級袋獸ex",
+   "set": "M1S",
+   "number": "051/063",
+   "en": "Mega Kangaskhan ex",
+   "chs": "超级袋兽ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-104",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 300,
+   "moves": [
+    "使者衝刺",
+    "機關槍合擊"
+   ],
+   "moves_chs": [
+    "使者冲刺",
+    "机关枪合击"
+   ]
+  },
+  "M1S-052": {
+   "tw": "信使鳥",
+   "set": "M1S",
+   "number": "052/063",
+   "en": "Delibird",
+   "chs": "信使鸟",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-105",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 90,
+   "moves": [
+    "急速之禮",
+    "重摑"
+   ],
+   "moves_chs": [
+    "急速之礼",
+    "重掴"
+   ]
+  },
+  "M1S-053": {
+   "tw": "捲捲耳",
+   "set": "M1S",
+   "number": "053/063",
+   "en": "Buneary",
+   "chs": "卷卷耳",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-107",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "撒嬌",
+    "跳接"
+   ],
+   "moves_chs": [
+    "撒娇",
+    "跳接"
+   ]
+  },
+  "M1S-054": {
+   "tw": "長耳兔",
+   "set": "M1S",
+   "number": "054/063",
+   "en": "Lopunny",
+   "chs": "长耳兔",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-108",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 110,
+   "moves": [
+    "魯莽踢",
+    "迴轉踢"
+   ],
+   "moves_chs": [
+    "鲁莽踢",
+    "回转踢"
+   ]
+  },
+  "M1S-055": {
+   "tw": "童偶熊",
+   "set": "M1S",
+   "number": "055/063",
+   "en": "Stufful",
+   "chs": "童偶熊",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-111",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "打擊",
+    "活蹦亂跳"
+   ],
+   "moves_chs": [
+    "打击",
+    "活蹦乱跳"
+   ]
+  },
+  "M1S-056": {
+   "tw": "穿著熊",
+   "set": "M1S",
+   "number": "056/063",
+   "en": "Bewear",
+   "chs": "穿着熊",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-112",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 130,
+   "moves": [
+    "拳骨",
+    "必殺金勾臂"
+   ],
+   "moves_chs": [
+    "拳骨",
+    "必杀金勾臂"
+   ]
+  },
+  "M1S-057": {
+   "tw": "奇異時鐘",
+   "set": "M1S",
+   "number": "057/063",
+   "en": "Strange Timepiece",
+   "chs": "奇异时钟",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-128",
+   "match": "art+10",
+   "category": "物品卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-058": {
+   "tw": "超級信號",
+   "set": "M1S",
+   "number": "058/063",
+   "en": "Mega Signal",
+   "chs": "超级信号",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-121",
+   "match": "art+7",
+   "category": "物品卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-059": {
+   "tw": "阿塞蘿拉的惡作劇",
+   "set": "M1S",
+   "number": "059/063",
+   "en": "Acerola's Mischief",
+   "chs": "阿塞萝拉的恶作剧",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-113",
+   "match": "art+7",
+   "category": "支援者卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-060": {
+   "tw": "滿充的體貼",
+   "set": "M1S",
+   "number": "060/063",
+   "en": "Wally's Compassion",
+   "chs": "满充的体贴",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-132",
+   "match": "art+11",
+   "category": "支援者卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-061": {
+   "tw": "活力森林",
+   "set": "M1S",
+   "number": "061/063",
+   "en": "Forest of Vitality",
+   "chs": "活力森林",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-117",
+   "match": "art+5",
+   "category": "競技場卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-062": {
+   "tw": "衝浪海灘",
+   "set": "M1S",
+   "number": "062/063",
+   "en": "Surfing Beach",
+   "chs": "冲浪海滩",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-129",
+   "match": "art+3",
+   "category": "競技場卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-063": {
+   "tw": "神秘花園",
+   "set": "M1S",
+   "number": "063/063",
+   "en": "Mystery Garden",
+   "chs": "神秘花园",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-122",
+   "match": "art+4",
+   "category": "競技場卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-064": {
+   "tw": "壺壺",
+   "set": "M1S",
+   "number": "064/063",
+   "en": "Shuckle",
+   "chs": "壶壶",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-011",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 80,
+   "moves": [
+    "發酵果汁",
+    "滾動"
+   ],
+   "moves_chs": [
+    "发酵果汁",
+    "滚动"
+   ]
+  },
+  "M1S-065": {
+   "tw": "鐵面忍者",
+   "set": "M1S",
+   "number": "065/063",
+   "en": "Ninjask",
+   "chs": "铁面忍者",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-017",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 80,
+   "moves": [
+    "脫殼",
+    "急速折返"
+   ],
+   "moves_chs": [
+    "脱壳",
+    "急速折返"
+   ]
+  },
+  "M1S-066": {
+   "tw": "小獅獅",
+   "set": "M1S",
+   "number": "066/063",
+   "en": "Litleo",
+   "chs": "小狮狮",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-023",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "火焰"
+   ],
+   "moves_chs": [
+    "火焰"
+   ]
+  },
+  "M1S-067": {
+   "tw": "雪笠怪",
+   "set": "M1S",
+   "number": "067/063",
+   "en": "Snover",
+   "chs": "雪笠怪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-035",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 90,
+   "moves": [
+    "敲擊",
+    "雪花冰"
+   ],
+   "moves_chs": [
+    "敲击",
+    "雪花冰"
+   ]
+  },
+  "M1S-068": {
+   "tw": "鋼炮臂蝦",
+   "set": "M1S",
+   "number": "068/063",
+   "en": "Clawitzer",
+   "chs": "钢炮臂虾",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-038",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 130,
+   "moves": [
+    "返回重載",
+    "水之發射器"
+   ],
+   "moves_chs": [
+    "返回重载",
+    "水之发射器"
+   ]
+  },
+  "M1S-069": {
+   "tw": "千面避役",
+   "set": "M1S",
+   "number": "069/063",
+   "en": "Inteleon",
+   "chs": "千面避役",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-041",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 150,
+   "moves": [
+    "擊斃",
+    "水射擊"
+   ],
+   "moves_chs": [
+    "击毙",
+    "水射击"
+   ]
+  },
+  "M1S-070": {
+   "tw": "傘電蜥",
+   "set": "M1S",
+   "number": "070/063",
+   "en": "Helioptile",
+   "chs": "伞电蜥",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-052",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "雙重抓"
+   ],
+   "moves_chs": [
+    "双重抓"
+   ]
+  },
+  "M1S-071": {
+   "tw": "胡地",
+   "set": "M1S",
+   "number": "071/063",
+   "en": "Alakazam",
+   "chs": "胡地",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-056",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 140,
+   "moves": [
+    "精神抽出",
+    "手之力量"
+   ],
+   "moves_chs": [
+    "精神抽出",
+    "手之力量"
+   ]
+  },
+  "M1S-072": {
+   "tw": "脫殼忍者",
+   "set": "M1S",
+   "number": "072/063",
+   "en": "Shedinja",
+   "chs": "脱壳忍者",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-061",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 60,
+   "moves": [
+    "脆弱蛻殼",
+    "傷害律動"
+   ],
+   "moves_chs": [
+    "脆弱蜕壳",
+    "伤害律动"
+   ]
+  },
+  "M1S-073": {
+   "tw": "墓揚犬",
+   "set": "M1S",
+   "number": "073/063",
+   "en": "Houndstone",
+   "chs": "墓扬犬",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-066",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 140,
+   "moves": [
+    "恐怖啃咬",
+    "頭突"
+   ],
+   "moves_chs": [
+    "恐怖啃咬",
+    "头突"
+   ]
+  },
+  "M1S-074": {
+   "tw": "信使鳥",
+   "set": "M1S",
+   "number": "074/063",
+   "en": "Delibird",
+   "chs": "信使鸟",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-105",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 90,
+   "moves": [
+    "急速之禮",
+    "重摑"
+   ],
+   "moves_chs": [
+    "急速之礼",
+    "重掴"
+   ]
+  },
+  "M1S-075": {
+   "tw": "童偶熊",
+   "set": "M1S",
+   "number": "075/063",
+   "en": "Stufful",
+   "chs": "童偶熊",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-111",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 70,
+   "moves": [
+    "打擊",
+    "活蹦亂跳"
+   ],
+   "moves_chs": [
+    "打击",
+    "活蹦乱跳"
+   ]
+  },
+  "M1S-076": {
+   "tw": "超級暴雪王ex",
+   "set": "M1S",
+   "number": "076/063",
+   "en": "Mega Abomasnow ex",
+   "chs": "超级暴雪王ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-036",
+   "match": "hp+type",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 350,
+   "moves": [
+    "山崩之錘",
+    "冰霜屏障"
+   ],
+   "moves_chs": [
+    "山崩之锤",
+    "冰霜屏障"
+   ]
+  },
+  "M1S-077": {
+   "tw": "超級雷電獸ex",
+   "set": "M1S",
+   "number": "077/063",
+   "en": "Mega Manectric ex",
+   "chs": "超级雷电兽ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-050",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 330,
+   "moves": [
+    "閃光射線",
+    "狂暴噴射"
+   ],
+   "moves_chs": [
+    "闪光射线",
+    "狂暴喷射"
+   ]
+  },
+  "M1S-078": {
+   "tw": "超級沙奈朵ex",
+   "set": "M1S",
+   "number": "078/063",
+   "en": "Mega Gardevoir ex",
+   "chs": "超级沙奈朵ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-060",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 360,
+   "moves": [
+    "盈溢祈願",
+    "超級交響樂"
+   ],
+   "moves_chs": [
+    "盈溢祈愿",
+    "超级交响乐"
+   ]
+  },
+  "M1S-079": {
+   "tw": "超級拉帝亞斯ex",
+   "set": "M1S",
+   "number": "079/063",
+   "en": "Mega Latias ex",
+   "chs": "超级拉帝亚斯ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-100",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 280,
+   "moves": [
+    "狡兔三窟",
+    "幻想脈衝"
+   ],
+   "moves_chs": [
+    "狡兔三窟",
+    "幻想脉冲"
+   ]
+  },
+  "M1S-080": {
+   "tw": "超級袋獸ex",
+   "set": "M1S",
+   "number": "080/063",
+   "en": "Mega Kangaskhan ex",
+   "chs": "超级袋兽ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-104",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 300,
+   "moves": [
+    "使者衝刺",
+    "機關槍合擊"
+   ],
+   "moves_chs": [
+    "使者冲刺",
+    "机关枪合击"
+   ]
+  },
+  "M1S-081": {
+   "tw": "好友寶芬",
+   "set": "M1S",
+   "number": "081/063",
+   "en": "Buddy-Buddy Poffin",
+   "chs": "好友宝芬",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-167",
+   "match": "art+46",
+   "category": "物品卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-082": {
+   "tw": "神奇糖果",
+   "set": "M1S",
+   "number": "082/063",
+   "en": "Rare Candy",
+   "chs": "神奇糖果",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-175",
+   "match": "art+48",
+   "category": "物品卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-083": {
+   "tw": "超級信號",
+   "set": "M1S",
+   "number": "083/063",
+   "en": "Mega Signal",
+   "chs": "超级信号",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-171",
+   "match": "art+24",
+   "category": "物品卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-084": {
+   "tw": "阿塞蘿拉的惡作劇",
+   "set": "M1S",
+   "number": "084/063",
+   "en": "Acerola's Mischief",
+   "chs": "阿塞萝拉的恶作剧",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-165",
+   "match": "art+39",
+   "category": "支援者卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-085": {
+   "tw": "滿充的體貼",
+   "set": "M1S",
+   "number": "085/063",
+   "en": "Wally's Compassion",
+   "chs": "满充的体贴",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-176",
+   "match": "art+57",
+   "category": "支援者卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-086": {
+   "tw": "神秘花園",
+   "set": "M1S",
+   "number": "086/063",
+   "en": "Mystery Garden",
+   "chs": "神秘花园",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-172",
+   "match": "art+32",
+   "category": "競技場卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-087": {
+   "tw": "超級沙奈朵ex",
+   "set": "M1S",
+   "number": "087/063",
+   "en": "Mega Gardevoir ex",
+   "chs": "超级沙奈朵ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-060",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 360,
+   "moves": [
+    "盈溢祈願",
+    "超級交響樂"
+   ],
+   "moves_chs": [
+    "盈溢祈愿",
+    "超级交响乐"
+   ]
+  },
+  "M1S-088": {
+   "tw": "超級拉帝亞斯ex",
+   "set": "M1S",
+   "number": "088/063",
+   "en": "Mega Latias ex",
+   "chs": "超级拉帝亚斯ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-100",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 280,
+   "moves": [
+    "狡兔三窟",
+    "幻想脈衝"
+   ],
+   "moves_chs": [
+    "狡兔三窟",
+    "幻想脉冲"
+   ]
+  },
+  "M1S-089": {
+   "tw": "超級袋獸ex",
+   "set": "M1S",
+   "number": "089/063",
+   "en": "Mega Kangaskhan ex",
+   "chs": "超级袋兽ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-104",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 300,
+   "moves": [
+    "使者衝刺",
+    "機關槍合擊"
+   ],
+   "moves_chs": [
+    "使者冲刺",
+    "机关枪合击"
+   ]
+  },
+  "M1S-090": {
+   "tw": "阿塞蘿拉的惡作劇",
+   "set": "M1S",
+   "number": "090/063",
+   "en": "Acerola's Mischief",
+   "chs": "阿塞萝拉的恶作剧",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-183",
+   "match": "art+25",
+   "category": "支援者卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-091": {
+   "tw": "滿充的體貼",
+   "set": "M1S",
+   "number": "091/063",
+   "en": "Wally's Compassion",
+   "chs": "满充的体贴",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me01-186",
+   "match": "art+21",
+   "category": "支援者卡",
+   "product": "擴充包「超級交響樂」"
+  },
+  "M1S-092": {
+   "tw": "超級沙奈朵ex",
+   "set": "M1S",
+   "number": "092/063",
+   "en": "Mega Gardevoir ex",
+   "chs": "超级沙奈朵ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me01-060",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「超級交響樂」",
+   "hp": 360,
+   "moves": [
+    "盈溢祈願",
+    "超級交響樂"
+   ],
+   "moves_chs": [
+    "盈溢祈愿",
+    "超级交响乐"
+   ]
+  },
+  "M2-001": {
+   "tw": "走路草",
+   "set": "M2",
+   "number": "001/080",
+   "en": "Oddish",
+   "chs": "走路草",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-001",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 50,
+   "moves": [
+    "種子炸彈"
+   ],
+   "moves_chs": [
+    "种子炸弹"
+   ]
+  },
+  "M2-002": {
+   "tw": "臭臭花",
+   "set": "M2",
+   "number": "002/080",
+   "en": "Gloom",
+   "chs": "臭臭花",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-002",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "灑口水"
+   ],
+   "moves_chs": [
+    "洒口水"
+   ]
+  },
+  "M2-003": {
+   "tw": "霸王花",
+   "set": "M2",
+   "number": "003/080",
+   "en": "Vileplume",
+   "chs": "霸王花",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-003",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 150,
+   "moves": [
+    "花粉炸彈",
+    "活潑鮮花"
+   ],
+   "moves_chs": [
+    "花粉炸弹",
+    "活泼鲜花"
+   ]
+  },
+  "M2-004": {
+   "tw": "超級赫拉克羅斯ex",
+   "set": "M2",
+   "number": "004/080",
+   "en": "Mega Heracross ex",
+   "chs": "超级赫拉克罗斯ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-004",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 280,
+   "moves": [
+    "重裝角擊",
+    "推山"
+   ],
+   "moves_chs": [
+    "重装角击",
+    "推山"
+   ]
+  },
+  "M2-005": {
+   "tw": "蓮葉童子",
+   "set": "M2",
+   "number": "005/080",
+   "en": "Lotad",
+   "chs": "莲叶童子",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-005",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "頭錘"
+   ],
+   "moves_chs": [
+    "头锤"
+   ]
+  },
+  "M2-006": {
+   "tw": "蓮帽小童",
+   "set": "M2",
+   "number": "006/080",
+   "en": "Lombre",
+   "chs": "莲帽小童",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-006",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 90,
+   "moves": [
+    "超級吸取"
+   ],
+   "moves_chs": [
+    "超级吸取"
+   ]
+  },
+  "M2-007": {
+   "tw": "樂天河童",
+   "set": "M2",
+   "number": "007/080",
+   "en": "Ludicolo",
+   "chs": "乐天河童",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-007",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 160,
+   "moves": [
+    "激動治癒",
+    "撞倒"
+   ],
+   "moves_chs": [
+    "激动治愈",
+    "撞倒"
+   ]
+  },
+  "M2-008": {
+   "tw": "蓋諾賽克特",
+   "set": "M2",
+   "number": "008/080",
+   "en": "Genesect",
+   "chs": "盖诺赛克特",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-008",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 120,
+   "moves": [
+    "昆蟲加農炮",
+    "高速攻擊"
+   ],
+   "moves_chs": [
+    "昆虫加农炮",
+    "高速攻击"
+   ]
+  },
+  "M2-009": {
+   "tw": "豆蟋蟀",
+   "set": "M2",
+   "number": "009/080",
+   "en": "Nymble",
+   "chs": "豆蟋蟀",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-009",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 50,
+   "moves": [
+    "躍動"
+   ],
+   "moves_chs": [
+    "跃动"
+   ]
+  },
+  "M2-010": {
+   "tw": "烈腿蝗",
+   "set": "M2",
+   "number": "010/080",
+   "en": "Lokix",
+   "chs": "烈腿蝗",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-010",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 120,
+   "moves": [
+    "踢倒",
+    "跳躍射擊"
+   ],
+   "moves_chs": [
+    "踢倒",
+    "跳跃射击"
+   ]
+  },
+  "M2-011": {
+   "tw": "小火龍",
+   "set": "M2",
+   "number": "011/080",
+   "en": "Charmander",
+   "chs": "小火龙",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-011",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 80,
+   "moves": [
+    "一身輕",
+    "火種"
+   ],
+   "moves_chs": [
+    "一身轻",
+    "火种"
+   ]
+  },
+  "M2-012": {
+   "tw": "火恐龍",
+   "set": "M2",
+   "number": "012/080",
+   "en": "Charmeleon",
+   "chs": "火恐龙",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-012",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 110,
+   "moves": [
+    "吐火"
+   ],
+   "moves_chs": [
+    "吐火"
+   ]
+  },
+  "M2-013": {
+   "tw": "超級噴火龍Xex",
+   "set": "M2",
+   "number": "013/080",
+   "en": "Mega Charizard X ex",
+   "chs": "超级喷火龙Xex",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-013",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 360,
+   "moves": [
+    "烈獄狂火X"
+   ],
+   "moves_chs": [
+    "烈狱狂火X"
+   ]
+  },
+  "M2-014": {
+   "tw": "火焰鳥",
+   "set": "M2",
+   "number": "014/080",
+   "en": "Moltres",
+   "chs": "火焰鸟",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-014",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 120,
+   "moves": [
+    "鬥志之翼"
+   ],
+   "moves_chs": [
+    "斗志之翼"
+   ]
+  },
+  "M2-015": {
+   "tw": "火紅不倒翁",
+   "set": "M2",
+   "number": "015/080",
+   "en": "Darumaka",
+   "chs": "火红不倒翁",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-015",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 80,
+   "moves": [
+    "火炎球"
+   ],
+   "moves_chs": [
+    "火炎球"
+   ]
+  },
+  "M2-016": {
+   "tw": "達摩狒狒",
+   "set": "M2",
+   "number": "016/080",
+   "en": "Darmanitan",
+   "chs": "达摩狒狒",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-016",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 150,
+   "moves": [
+    "火炎球"
+   ],
+   "moves_chs": [
+    "火炎球"
+   ]
+  },
+  "M2-017": {
+   "tw": "萊希拉姆",
+   "set": "M2",
+   "number": "017/080",
+   "en": "Reshiram",
+   "chs": "莱希拉姆",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-017",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 130,
+   "moves": [
+    "烈焰",
+    "燃燒閃焰"
+   ],
+   "moves_chs": [
+    "烈焰",
+    "燃烧闪焰"
+   ]
+  },
+  "M2-018": {
+   "tw": "花舞鳥ex",
+   "set": "M2",
+   "number": "018/080",
+   "en": "Oricorio ex",
+   "chs": "花舞鸟ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-018",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 190,
+   "moves": [
+    "激動渦輪",
+    "火焰之翼"
+   ],
+   "moves_chs": [
+    "激动涡轮",
+    "火焰之翼"
+   ]
+  },
+  "M2-019": {
+   "tw": "炭小侍",
+   "set": "M2",
+   "number": "019/080",
+   "en": "Charcadet",
+   "chs": "炭小侍",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-019",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "集力",
+    "劈打"
+   ],
+   "moves_chs": [
+    "集力",
+    "劈打"
+   ]
+  },
+  "M2-020": {
+   "tw": "蒼炎刃鬼",
+   "set": "M2",
+   "number": "020/080",
+   "en": "Ceruledge",
+   "chs": "苍炎刃鬼",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-020",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 140,
+   "moves": [
+    "煉獄斬"
+   ],
+   "moves_chs": [
+    "炼狱斩"
+   ]
+  },
+  "M2-021": {
+   "tw": "小海獅",
+   "set": "M2",
+   "number": "021/080",
+   "en": "Seel",
+   "chs": "小海狮",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-021",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 80,
+   "moves": [
+    "泡沫吸取"
+   ],
+   "moves_chs": [
+    "泡沫吸取"
+   ]
+  },
+  "M2-022": {
+   "tw": "白海獅",
+   "set": "M2",
+   "number": "022/080",
+   "en": "Dewgong",
+   "chs": "白海狮",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-022",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 130,
+   "moves": [
+    "厚脂肪",
+    "摔打"
+   ],
+   "moves_chs": [
+    "厚脂肪",
+    "摔打"
+   ]
+  },
+  "M2-023": {
+   "tw": "小山豬",
+   "set": "M2",
+   "number": "023/080",
+   "en": "Swinub",
+   "chs": "小山猪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-023",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "踩",
+    "雪花冰"
+   ],
+   "moves_chs": [
+    "踩",
+    "雪花冰"
+   ]
+  },
+  "M2-024": {
+   "tw": "長毛豬",
+   "set": "M2",
+   "number": "024/080",
+   "en": "Piloswine",
+   "chs": "长毛猪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-024",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 100,
+   "moves": [
+    "上衝",
+    "冰霜粉碎"
+   ],
+   "moves_chs": [
+    "上冲",
+    "冰霜粉碎"
+   ]
+  },
+  "M2-025": {
+   "tw": "象牙豬",
+   "set": "M2",
+   "number": "025/080",
+   "en": "Mamoswine",
+   "chs": "象牙猪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-025",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 180,
+   "moves": [
+    "摧毀",
+    "暴雪刀鋒"
+   ],
+   "moves_chs": [
+    "摧毁",
+    "暴雪刀锋"
+   ]
+  },
+  "M2-026": {
+   "tw": "水君",
+   "set": "M2",
+   "number": "026/080",
+   "en": "Suicune",
+   "chs": "水君",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-026",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 130,
+   "moves": [
+    "水晶墜落"
+   ],
+   "moves_chs": [
+    "水晶坠落"
+   ]
+  },
+  "M2-027": {
+   "tw": "波加曼",
+   "set": "M2",
+   "number": "027/080",
+   "en": "Piplup",
+   "chs": "波加曼",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-027",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "朋友呼喚",
+    "撞擊"
+   ],
+   "moves_chs": [
+    "朋友呼唤",
+    "撞击"
+   ]
+  },
+  "M2-028": {
+   "tw": "波皇子",
+   "set": "M2",
+   "number": "028/080",
+   "en": "Prinplup",
+   "chs": "呱呱泡蛙",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-028",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 100,
+   "moves": [
+    "啄",
+    "瞄準俯衝"
+   ],
+   "moves_chs": [
+    "啄",
+    "瞄准俯冲"
+   ]
+  },
+  "M2-029": {
+   "tw": "洛托姆ex",
+   "set": "M2",
+   "number": "029/080",
+   "en": "Rotom ex",
+   "chs": "洛托姆ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-029",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 190,
+   "moves": [
+    "多重轉接",
+    "十萬伏特"
+   ],
+   "moves_chs": [
+    "多重转接",
+    "十万伏特"
+   ]
+  },
+  "M2-030": {
+   "tw": "來電汪",
+   "set": "M2",
+   "number": "030/080",
+   "en": "Yamper",
+   "chs": "来电汪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-030",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "嬉鬧"
+   ],
+   "moves_chs": [
+    "嬉闹"
+   ]
+  },
+  "M2-031": {
+   "tw": "逐電犬",
+   "set": "M2",
+   "number": "031/080",
+   "en": "Boltund",
+   "chs": "逐电犬",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-031",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 130,
+   "moves": [
+    "電氣狂奔"
+   ],
+   "moves_chs": [
+    "电气狂奔"
+   ]
+  },
+  "M2-032": {
+   "tw": "布撥",
+   "set": "M2",
+   "number": "032/080",
+   "en": "Pawmi",
+   "chs": "布拨",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-032",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 60,
+   "moves": [
+    "叫聲",
+    "小電氣"
+   ],
+   "moves_chs": [
+    "叫声",
+    "小电气"
+   ]
+  },
+  "M2-033": {
+   "tw": "布土撥",
+   "set": "M2",
+   "number": "033/080",
+   "en": "Pawmo",
+   "chs": "布土拨",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-033",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 90,
+   "moves": [
+    "麻麻拳"
+   ],
+   "moves_chs": [
+    "麻麻拳"
+   ]
+  },
+  "M2-034": {
+   "tw": "巴布土撥",
+   "set": "M2",
+   "number": "034/080",
+   "en": "Pawmot",
+   "chs": "巴布土拨",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-034",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 140,
+   "moves": [
+    "怒氣拳"
+   ],
+   "moves_chs": [
+    "怒气拳"
+   ]
+  },
+  "M2-035": {
+   "tw": "夢妖",
+   "set": "M2",
+   "number": "035/080",
+   "en": "Misdreavus",
+   "chs": "梦妖",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-035",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "咒怨一下"
+   ],
+   "moves_chs": [
+    "咒怨一下"
+   ]
+  },
+  "M2-036": {
+   "tw": "夢妖魔ex",
+   "set": "M2",
+   "number": "036/080",
+   "en": "Mismagius ex",
+   "chs": "梦妖魔ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-036",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 260,
+   "moves": [
+    "漩渦言靈",
+    "六之魔法"
+   ],
+   "moves_chs": [
+    "漩涡言灵",
+    "六之魔法"
+   ]
+  },
+  "M2-037": {
+   "tw": "木棉球",
+   "set": "M2",
+   "number": "037/080",
+   "en": "Cottonee",
+   "chs": "木棉球",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "mep-018",
+   "match": "dex+hp(promo)",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 60,
+   "moves": [
+    "呼喚"
+   ],
+   "moves_chs": [
+    "呼唤"
+   ]
+  },
+  "M2-038": {
+   "tw": "風妖精",
+   "set": "M2",
+   "number": "038/080",
+   "en": "Whimsicott",
+   "chs": "风妖精",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "mep-019",
+   "match": "dex+hp(promo)",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 90,
+   "moves": [
+    "治癒棉絮",
+    "急速折返"
+   ],
+   "moves_chs": [
+    "治愈棉絮",
+    "急速折返"
+   ]
+  },
+  "M2-039": {
+   "tw": "蒼響",
+   "set": "M2",
+   "number": "039/080",
+   "en": "Zacian",
+   "chs": "苍响",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-045",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 130,
+   "moves": [
+    "界限破壞"
+   ],
+   "moves_chs": [
+    "界限破坏"
+   ]
+  },
+  "M2-040": {
+   "tw": "納噬草",
+   "set": "M2",
+   "number": "040/080",
+   "en": "Bramblin",
+   "chs": "纳噬草",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-046",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 50,
+   "moves": [
+    "悄聲加害"
+   ],
+   "moves_chs": [
+    "悄声加害"
+   ]
+  },
+  "M2-041": {
+   "tw": "怖納噬草",
+   "set": "M2",
+   "number": "041/080",
+   "en": "Brambleghast",
+   "chs": "怖纳噬草",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-047",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 100,
+   "moves": [
+    "恐慌牢籠",
+    "‌念動彈"
+   ],
+   "moves_chs": [
+    "恐慌牢笼",
+    "‌念动弹"
+   ]
+  },
+  "M2-042": {
+   "tw": "帕底亞 肯泰羅",
+   "set": "M2",
+   "number": "042/080",
+   "en": "Paldean Tauros",
+   "chs": "帕底亚 肯泰罗",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-048",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 130,
+   "moves": [
+    "憤怒猛撞",
+    "捨身衝撞"
+   ],
+   "moves_chs": [
+    "愤怒猛撞",
+    "舍身冲撞"
+   ]
+  },
+  "M2-043": {
+   "tw": "天蠍",
+   "set": "M2",
+   "number": "043/080",
+   "en": "Gligar",
+   "chs": "天蝎",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-049",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "毒擊"
+   ],
+   "moves_chs": [
+    "毒击"
+   ]
+  },
+  "M2-044": {
+   "tw": "天蠍王",
+   "set": "M2",
+   "number": "044/080",
+   "en": "Gliscor",
+   "chs": "天蝎王",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-050",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 120,
+   "moves": [
+    "毒陣"
+   ],
+   "moves_chs": [
+    "毒阵"
+   ]
+  },
+  "M2-045": {
+   "tw": "大顎蟻",
+   "set": "M2",
+   "number": "045/080",
+   "en": "Trapinch",
+   "chs": "大颚蚁",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-051",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "二連頭錘"
+   ],
+   "moves_chs": [
+    "二连头锤"
+   ]
+  },
+  "M2-046": {
+   "tw": "超音波幼蟲",
+   "set": "M2",
+   "number": "046/080",
+   "en": "Vibrava",
+   "chs": "超音波幼虫",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-052",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 90,
+   "moves": [
+    "超震動"
+   ],
+   "moves_chs": [
+    "超震动"
+   ]
+  },
+  "M2-047": {
+   "tw": "沙漠蜻蜓",
+   "set": "M2",
+   "number": "047/080",
+   "en": "Flygon",
+   "chs": "沙漠蜻蜓",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-053",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 150,
+   "moves": [
+    "沙之羽擊",
+    "利刃之風"
+   ],
+   "moves_chs": [
+    "沙之羽击",
+    "利刃之风"
+   ]
+  },
+  "M2-048": {
+   "tw": "狃拉",
+   "set": "M2",
+   "number": "048/080",
+   "en": "Sneasel",
+   "chs": "狃拉",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "mep-020",
+   "match": "dex+hp(promo)",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "豎爪",
+    "抓"
+   ],
+   "moves_chs": [
+    "竖爪",
+    "抓"
+   ]
+  },
+  "M2-049": {
+   "tw": "瑪狃拉",
+   "set": "M2",
+   "number": "049/080",
+   "en": "Weavile",
+   "chs": "玛狃拉",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "mep-021",
+   "match": "dex+hp(promo)",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 90,
+   "moves": [
+    "報應爪",
+    "居合斬"
+   ],
+   "moves_chs": [
+    "报应爪",
+    "居合斩"
+   ]
+  },
+  "M2-050": {
+   "tw": "利牙魚",
+   "set": "M2",
+   "number": "050/080",
+   "en": "Carvanha",
+   "chs": "利牙鱼",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-060",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "突擊"
+   ],
+   "moves_chs": [
+    "突击"
+   ]
+  },
+  "M2-051": {
+   "tw": "超級巨牙鯊ex",
+   "set": "M2",
+   "number": "051/080",
+   "en": "Mega Sharpedo ex",
+   "chs": "超级巨牙鲨ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-061",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 330,
+   "moves": [
+    "貪心之牙",
+    "飢渴下巴"
+   ],
+   "moves_chs": [
+    "贪心之牙",
+    "饥渴下巴"
+   ]
+  },
+  "M2-052": {
+   "tw": "飯匙蛇",
+   "set": "M2",
+   "number": "052/080",
+   "en": "Seviper",
+   "chs": "饭匙蛇",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-062",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 120,
+   "moves": [
+    "激動力量",
+    "漆黑之牙"
+   ],
+   "moves_chs": [
+    "激动力量",
+    "漆黑之牙"
+   ]
+  },
+  "M2-053": {
+   "tw": "黑眼鱷",
+   "set": "M2",
+   "number": "053/080",
+   "en": "Sandile",
+   "chs": "黑眼鳄",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-064",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "衝撞",
+    "後踢"
+   ],
+   "moves_chs": [
+    "冲撞",
+    "后踢"
+   ]
+  },
+  "M2-054": {
+   "tw": "混混鱷",
+   "set": "M2",
+   "number": "054/080",
+   "en": "Krokorok",
+   "chs": "混混鳄",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-065",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 100,
+   "moves": [
+    "咬住",
+    "正面對決"
+   ],
+   "moves_chs": [
+    "咬住",
+    "正面对决"
+   ]
+  },
+  "M2-055": {
+   "tw": "流氓鱷",
+   "set": "M2",
+   "number": "055/080",
+   "en": "Krookodile",
+   "chs": "流氓鳄",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-066",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 170,
+   "moves": [
+    "復仇獠牙",
+    "頭突"
+   ],
+   "moves_chs": [
+    "复仇獠牙",
+    "头突"
+   ]
+  },
+  "M2-056": {
+   "tw": "毒電嬰",
+   "set": "M2",
+   "number": "056/080",
+   "en": "Toxel",
+   "chs": "电音婴",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-067",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "呼朋引伴",
+    "調皮踢"
+   ],
+   "moves_chs": [
+    "呼朋引伴",
+    "调皮踢"
+   ]
+  },
+  "M2-057": {
+   "tw": "顫弦蠑螈",
+   "set": "M2",
+   "number": "057/080",
+   "en": "Toxtricity",
+   "chs": "颤弦蝾螈",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-068",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 140,
+   "moves": [
+    "惡棍衝天",
+    "重摑"
+   ],
+   "moves_chs": [
+    "恶棍冲天",
+    "重掴"
+   ]
+  },
+  "M2-058": {
+   "tw": "帝王拿波ex",
+   "set": "M2",
+   "number": "058/080",
+   "en": "Empoleon ex",
+   "chs": "帝王拿波ex",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-070",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 320,
+   "moves": [
+    "皇帝之勢",
+    "鐵羽毛"
+   ],
+   "moves_chs": [
+    "皇帝之势",
+    "铁羽毛"
+   ]
+  },
+  "M2-059": {
+   "tw": "銅鏡怪",
+   "set": "M2",
+   "number": "059/080",
+   "en": "Bronzor",
+   "chs": "铜镜怪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-071",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 80,
+   "moves": [
+    "鐵壁",
+    "滾動"
+   ],
+   "moves_chs": [
+    "铁壁",
+    "滚动"
+   ]
+  },
+  "M2-060": {
+   "tw": "青銅鐘",
+   "set": "M2",
+   "number": "060/080",
+   "en": "Bronzong",
+   "chs": "青铜钟",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-072",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 140,
+   "moves": [
+    "三重抽出",
+    "道具擊落"
+   ],
+   "moves_chs": [
+    "三重抽出",
+    "道具击落"
+   ]
+  },
+  "M2-061": {
+   "tw": "托戈德瑪爾",
+   "set": "M2",
+   "number": "061/080",
+   "en": "Togedemaru",
+   "chs": "托戈德玛尔",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-073",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 80,
+   "moves": [
+    "尋找朋友",
+    "咬"
+   ],
+   "moves_chs": [
+    "寻找朋友",
+    "咬"
+   ]
+  },
+  "M2-062": {
+   "tw": "鋁鋼龍",
+   "set": "M2",
+   "number": "062/080",
+   "en": "Duraludon",
+   "chs": "铝钢龙",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-074",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 130,
+   "moves": [
+    "破壞光線"
+   ],
+   "moves_chs": [
+    "破坏光线"
+   ]
+  },
+  "M2-063": {
+   "tw": "鋁鋼橋龍",
+   "set": "M2",
+   "number": "063/080",
+   "en": "Archaludon",
+   "chs": "铝钢桥龙",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-075",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 180,
+   "moves": [
+    "塗層攻擊"
+   ],
+   "moves_chs": [
+    "涂层攻击"
+   ]
+  },
+  "M2-064": {
+   "tw": "胖丁",
+   "set": "M2",
+   "number": "064/080",
+   "en": "Jigglypuff",
+   "chs": "胖丁",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-076",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "滾球"
+   ],
+   "moves_chs": [
+    "滚球"
+   ]
+  },
+  "M2-065": {
+   "tw": "胖可丁",
+   "set": "M2",
+   "number": "065/080",
+   "en": "Wigglytuff",
+   "chs": "胖可丁",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-077",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 120,
+   "moves": [
+    "輪唱",
+    "地球上投"
+   ],
+   "moves_chs": [
+    "轮唱",
+    "地球上投"
+   ]
+  },
+  "M2-066": {
+   "tw": "長尾怪手",
+   "set": "M2",
+   "number": "066/080",
+   "en": "Aipom",
+   "chs": "长尾怪手",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-078",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "驚嚇"
+   ],
+   "moves_chs": [
+    "惊吓"
+   ]
+  },
+  "M2-067": {
+   "tw": "雙尾怪手",
+   "set": "M2",
+   "number": "067/080",
+   "en": "Ambipom",
+   "chs": "双尾怪手",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-079",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 110,
+   "moves": [
+    "巴掌",
+    "雙尾"
+   ],
+   "moves_chs": [
+    "巴掌",
+    "双尾"
+   ]
+  },
+  "M2-068": {
+   "tw": "圖圖犬",
+   "set": "M2",
+   "number": "068/080",
+   "en": "Smeargle",
+   "chs": "图图犬",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-080",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 80,
+   "moves": [
+    "能量寫生",
+    "鉤住"
+   ],
+   "moves_chs": [
+    "能量写生",
+    "钩住"
+   ]
+  },
+  "M2-069": {
+   "tw": "蛇紋熊",
+   "set": "M2",
+   "number": "069/080",
+   "en": "Zigzagoon",
+   "chs": "蛇纹熊",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-081",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "偷襲"
+   ],
+   "moves_chs": [
+    "偷袭"
+   ]
+  },
+  "M2-070": {
+   "tw": "直衝熊",
+   "set": "M2",
+   "number": "070/080",
+   "en": "Linoone",
+   "chs": "直冲熊",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-082",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 100,
+   "moves": [
+    "激動衝刺",
+    "劈開"
+   ],
+   "moves_chs": [
+    "激动冲刺",
+    "劈开"
+   ]
+  },
+  "M2-071": {
+   "tw": "捲捲耳",
+   "set": "M2",
+   "number": "071/080",
+   "en": "Buneary",
+   "chs": "卷卷耳",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-083",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "雀躍",
+    "踢"
+   ],
+   "moves_chs": [
+    "雀跃",
+    "踢"
+   ]
+  },
+  "M2-072": {
+   "tw": "超級長耳兔ex",
+   "set": "M2",
+   "number": "072/080",
+   "en": "Mega Lopunny ex",
+   "chs": "超级长耳兔ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-084",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 330,
+   "moves": [
+    "疾風直撞",
+    "跳躍扣殺"
+   ],
+   "moves_chs": [
+    "疾风直撞",
+    "跳跃扣杀"
+   ]
+  },
+  "M2-073": {
+   "tw": "超大冰淇淋",
+   "set": "M2",
+   "number": "073/080",
+   "en": "Jumbo Ice Cream",
+   "chs": "超大冰淇淋",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-091",
+   "match": "art+4",
+   "category": "物品卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-074": {
+   "tw": "高溫燃燒器",
+   "set": "M2",
+   "number": "074/080",
+   "en": "Blowtorch",
+   "chs": "高温燃烧器",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-086",
+   "match": "art+4",
+   "category": "物品卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-075": {
+   "tw": "神聖護符",
+   "set": "M2",
+   "number": "075/080",
+   "en": "Sacred Charm",
+   "chs": "神圣护符",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-093",
+   "match": "art+4",
+   "category": "寶可夢道具",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-076": {
+   "tw": "越橘的一步棋",
+   "set": "M2",
+   "number": "076/080",
+   "en": "Grimsley's Move",
+   "chs": "越橘的一步棋",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-090",
+   "match": "art+2",
+   "category": "支援者卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-077": {
+   "tw": "小光",
+   "set": "M2",
+   "number": "077/080",
+   "en": "Dawn",
+   "chs": "小光",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-087",
+   "match": "art+3",
+   "category": "支援者卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-078": {
+   "tw": "吹火人",
+   "set": "M2",
+   "number": "078/080",
+   "en": "Firebreather",
+   "chs": "吹火人",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-089",
+   "match": "art+7",
+   "category": "支援者卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-079": {
+   "tw": "對戰圓形競技場",
+   "set": "M2",
+   "number": "079/080",
+   "en": "Battle Cage",
+   "chs": "对战圆形竞技场",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-085",
+   "match": "art+7",
+   "category": "競技場卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-080": {
+   "tw": "暈眩山谷",
+   "set": "M2",
+   "number": "080/080",
+   "en": "Dizzying Valley",
+   "chs": "晕眩山谷",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-088",
+   "match": "art+3",
+   "category": "競技場卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-081": {
+   "tw": "樂天河童",
+   "set": "M2",
+   "number": "081/080",
+   "en": "Ludicolo",
+   "chs": "乐天河童",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-007",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 160,
+   "moves": [
+    "激動治癒",
+    "撞倒"
+   ],
+   "moves_chs": [
+    "激动治愈",
+    "撞倒"
+   ]
+  },
+  "M2-082": {
+   "tw": "豆蟋蟀",
+   "set": "M2",
+   "number": "082/080",
+   "en": "Nymble",
+   "chs": "豆蟋蟀",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-009",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 50,
+   "moves": [
+    "躍動"
+   ],
+   "moves_chs": [
+    "跃动"
+   ]
+  },
+  "M2-083": {
+   "tw": "炭小侍",
+   "set": "M2",
+   "number": "083/080",
+   "en": "Charcadet",
+   "chs": "炭小侍",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-019",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "集力",
+    "劈打"
+   ],
+   "moves_chs": [
+    "集力",
+    "劈打"
+   ]
+  },
+  "M2-084": {
+   "tw": "白海獅",
+   "set": "M2",
+   "number": "084/080",
+   "en": "Dewgong",
+   "chs": "白海狮",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-022",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 130,
+   "moves": [
+    "厚脂肪",
+    "摔打"
+   ],
+   "moves_chs": [
+    "厚脂肪",
+    "摔打"
+   ]
+  },
+  "M2-085": {
+   "tw": "波加曼",
+   "set": "M2",
+   "number": "085/080",
+   "en": "Piplup",
+   "chs": "波加曼",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-027",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "朋友呼喚",
+    "撞擊"
+   ],
+   "moves_chs": [
+    "朋友呼唤",
+    "撞击"
+   ]
+  },
+  "M2-086": {
+   "tw": "來電汪",
+   "set": "M2",
+   "number": "086/080",
+   "en": "Yamper",
+   "chs": "来电汪",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-030",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 70,
+   "moves": [
+    "嬉鬧"
+   ],
+   "moves_chs": [
+    "嬉闹"
+   ]
+  },
+  "M2-087": {
+   "tw": "蒼響",
+   "set": "M2",
+   "number": "087/080",
+   "en": "Zacian",
+   "chs": "苍响",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-045",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 130,
+   "moves": [
+    "界限破壞"
+   ],
+   "moves_chs": [
+    "界限破坏"
+   ]
+  },
+  "M2-088": {
+   "tw": "沙漠蜻蜓",
+   "set": "M2",
+   "number": "088/080",
+   "en": "Flygon",
+   "chs": "沙漠蜻蜓",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-053",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 150,
+   "moves": [
+    "沙之羽擊",
+    "利刃之風"
+   ],
+   "moves_chs": [
+    "沙之羽击",
+    "利刃之风"
+   ]
+  },
+  "M2-089": {
+   "tw": "顫弦蠑螈",
+   "set": "M2",
+   "number": "089/080",
+   "en": "Toxtricity",
+   "chs": "颤弦蝾螈",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-068",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 140,
+   "moves": [
+    "惡棍衝天",
+    "重摑"
+   ],
+   "moves_chs": [
+    "恶棍冲天",
+    "重掴"
+   ]
+  },
+  "M2-090": {
+   "tw": "托戈德瑪爾",
+   "set": "M2",
+   "number": "090/080",
+   "en": "Togedemaru",
+   "chs": "托戈德玛尔",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-073",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 80,
+   "moves": [
+    "尋找朋友",
+    "咬"
+   ],
+   "moves_chs": [
+    "寻找朋友",
+    "咬"
+   ]
+  },
+  "M2-091": {
+   "tw": "胖可丁",
+   "set": "M2",
+   "number": "091/080",
+   "en": "Wigglytuff",
+   "chs": "胖可丁",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-077",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 120,
+   "moves": [
+    "輪唱",
+    "地球上投"
+   ],
+   "moves_chs": [
+    "轮唱",
+    "地球上投"
+   ]
+  },
+  "M2-092": {
+   "tw": "雙尾怪手",
+   "set": "M2",
+   "number": "092/080",
+   "en": "Ambipom",
+   "chs": "双尾怪手",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-079",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 110,
+   "moves": [
+    "巴掌",
+    "雙尾"
+   ],
+   "moves_chs": [
+    "巴掌",
+    "双尾"
+   ]
+  },
+  "M2-093": {
+   "tw": "超級赫拉克羅斯ex",
+   "set": "M2",
+   "number": "093/080",
+   "en": "Mega Heracross ex",
+   "chs": "超级赫拉克罗斯ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-004",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 280,
+   "moves": [
+    "重裝角擊",
+    "推山"
+   ],
+   "moves_chs": [
+    "重装角击",
+    "推山"
+   ]
+  },
+  "M2-094": {
+   "tw": "超級噴火龍Xex",
+   "set": "M2",
+   "number": "094/080",
+   "en": "Mega Charizard X ex",
+   "chs": "超级喷火龙Xex",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-013",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 360,
+   "moves": [
+    "烈獄狂火X"
+   ],
+   "moves_chs": [
+    "烈狱狂火X"
+   ]
+  },
+  "M2-095": {
+   "tw": "花舞鳥ex",
+   "set": "M2",
+   "number": "095/080",
+   "en": "Oricorio ex",
+   "chs": "花舞鸟ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-018",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 190,
+   "moves": [
+    "激動渦輪",
+    "火焰之翼"
+   ],
+   "moves_chs": [
+    "激动涡轮",
+    "火焰之翼"
+   ]
+  },
+  "M2-096": {
+   "tw": "洛托姆ex",
+   "set": "M2",
+   "number": "096/080",
+   "en": "Rotom ex",
+   "chs": "洛托姆ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-029",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 190,
+   "moves": [
+    "多重轉接",
+    "十萬伏特"
+   ],
+   "moves_chs": [
+    "多重转接",
+    "十万伏特"
+   ]
+  },
+  "M2-097": {
+   "tw": "夢妖魔ex",
+   "set": "M2",
+   "number": "097/080",
+   "en": "Mismagius ex",
+   "chs": "梦妖魔ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-036",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 260,
+   "moves": [
+    "漩渦言靈",
+    "六之魔法"
+   ],
+   "moves_chs": [
+    "漩涡言灵",
+    "六之魔法"
+   ]
+  },
+  "M2-098": {
+   "tw": "超級巨牙鯊ex",
+   "set": "M2",
+   "number": "098/080",
+   "en": "Mega Sharpedo ex",
+   "chs": "超级巨牙鲨ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-061",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 330,
+   "moves": [
+    "貪心之牙",
+    "飢渴下巴"
+   ],
+   "moves_chs": [
+    "贪心之牙",
+    "饥渴下巴"
+   ]
+  },
+  "M2-099": {
+   "tw": "帝王拿波ex",
+   "set": "M2",
+   "number": "099/080",
+   "en": "Empoleon ex",
+   "chs": "帝王拿波ex",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-070",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 320,
+   "moves": [
+    "皇帝之勢",
+    "鐵羽毛"
+   ],
+   "moves_chs": [
+    "皇帝之势",
+    "铁羽毛"
+   ]
+  },
+  "M2-100": {
+   "tw": "超級長耳兔ex",
+   "set": "M2",
+   "number": "100/080",
+   "en": "Mega Lopunny ex",
+   "chs": "超级长耳兔ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-084",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 330,
+   "moves": [
+    "疾風直撞",
+    "跳躍扣殺"
+   ],
+   "moves_chs": [
+    "疾风直撞",
+    "跳跃扣杀"
+   ]
+  },
+  "M2-101": {
+   "tw": "高溫燃燒器",
+   "set": "M2",
+   "number": "101/080",
+   "en": "Blowtorch",
+   "chs": "高温燃烧器",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-117",
+   "match": "art+14",
+   "category": "物品卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-102": {
+   "tw": "寶可夢交替",
+   "set": "M2",
+   "number": "102/080",
+   "en": "Switch",
+   "chs": "宝可梦交替",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-123",
+   "match": "art+26",
+   "category": "物品卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-103": {
+   "tw": "神聖護符",
+   "set": "M2",
+   "number": "103/080",
+   "en": "Sacred Charm",
+   "chs": "神圣护符",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-122",
+   "match": "art+40",
+   "category": "寶可夢道具",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-104": {
+   "tw": "龐克頭盔",
+   "set": "M2",
+   "number": "104/080",
+   "en": "Punk Helmet",
+   "chs": "庞克头盔",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-121",
+   "match": "art+28",
+   "category": "寶可夢道具",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-105": {
+   "tw": "越橘的一步棋",
+   "set": "M2",
+   "number": "105/080",
+   "en": "Grimsley's Move",
+   "chs": "越橘的一步棋",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-120",
+   "match": "art+19",
+   "category": "支援者卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-106": {
+   "tw": "小光",
+   "set": "M2",
+   "number": "106/080",
+   "en": "Dawn",
+   "chs": "小光",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-118",
+   "match": "art+29",
+   "category": "支援者卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-107": {
+   "tw": "吹火人",
+   "set": "M2",
+   "number": "107/080",
+   "en": "Firebreather",
+   "chs": "吹火人",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-119",
+   "match": "art+18",
+   "category": "支援者卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-108": {
+   "tw": "對戰圓形競技場",
+   "set": "M2",
+   "number": "108/080",
+   "en": "Battle Cage",
+   "chs": "对战圆形竞技场",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-116",
+   "match": "art+36",
+   "category": "競技場卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-109": {
+   "tw": "燃火能量",
+   "set": "M2",
+   "number": "109/080",
+   "en": "Ignition Energy",
+   "chs": "燃火能量",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-124",
+   "match": "art+9",
+   "category": "特殊能量卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-110": {
+   "tw": "超級噴火龍Xex",
+   "set": "M2",
+   "number": "110/080",
+   "en": "Mega Charizard X ex",
+   "chs": "超级喷火龙Xex",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-013",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 360,
+   "moves": [
+    "烈獄狂火X"
+   ],
+   "moves_chs": [
+    "烈狱狂火X"
+   ]
+  },
+  "M2-111": {
+   "tw": "花舞鳥ex",
+   "set": "M2",
+   "number": "111/080",
+   "en": "Oricorio ex",
+   "chs": "花舞鸟ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-018",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 190,
+   "moves": [
+    "激動渦輪",
+    "火焰之翼"
+   ],
+   "moves_chs": [
+    "激动涡轮",
+    "火焰之翼"
+   ]
+  },
+  "M2-112": {
+   "tw": "洛托姆ex",
+   "set": "M2",
+   "number": "112/080",
+   "en": "Rotom ex",
+   "chs": "洛托姆ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-029",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 190,
+   "moves": [
+    "多重轉接",
+    "十萬伏特"
+   ],
+   "moves_chs": [
+    "多重转接",
+    "十万伏特"
+   ]
+  },
+  "M2-113": {
+   "tw": "超級巨牙鯊ex",
+   "set": "M2",
+   "number": "113/080",
+   "en": "Mega Sharpedo ex",
+   "chs": "超级巨牙鲨ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-061",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 330,
+   "moves": [
+    "貪心之牙",
+    "飢渴下巴"
+   ],
+   "moves_chs": [
+    "贪心之牙",
+    "饥渴下巴"
+   ]
+  },
+  "M2-114": {
+   "tw": "超級長耳兔ex",
+   "set": "M2",
+   "number": "114/080",
+   "en": "Mega Lopunny ex",
+   "chs": "超级长耳兔ex",
+   "chs_official": false,
+   "chs_source": "official-dex",
+   "en_id": "me02-084",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 330,
+   "moves": [
+    "疾風直撞",
+    "跳躍扣殺"
+   ],
+   "moves_chs": [
+    "疾风直撞",
+    "跳跃扣杀"
+   ]
+  },
+  "M2-115": {
+   "tw": "小光",
+   "set": "M2",
+   "number": "115/080",
+   "en": "Dawn",
+   "chs": "小光",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-129",
+   "match": "art+18",
+   "category": "支援者卡",
+   "product": "擴充包「烈獄狂火X」"
+  },
+  "M2-116": {
+   "tw": "超級噴火龍Xex",
+   "set": "M2",
+   "number": "116/080",
+   "en": "Mega Charizard X ex",
+   "chs": "超级喷火龙Xex",
+   "chs_official": false,
+   "chs_source": "t2s",
+   "en_id": "me02-013",
+   "match": "dex+hp",
+   "category": "招式",
+   "product": "擴充包「烈獄狂火X」",
+   "hp": 360,
+   "moves": [
+    "烈獄狂火X"
+   ],
+   "moves_chs": [
+    "烈狱狂火X"
+   ]
+  }
+ },
+ "names_tw": [
+  "妙蛙種子",
+  "妙蛙草",
+  "超級妙蛙花ex",
+  "蛋蛋",
+  "椰蛋樹",
+  "時拉比",
+  "橡實果",
+  "長鼻葉",
+  "狡猾天狗",
+  "六尾",
+  "九尾",
+  "呆火駝",
+  "超級噴火駝ex",
+  "波爾凱尼恩",
+  "炎兔兒",
+  "騰蹴小將",
+  "閃焰王牌",
+  "龍蝦小兵",
+  "索財靈",
+  "穿山鼠",
+  "穿山王",
+  "大岩蛇",
+  "無畏小子",
+  "幕下力士",
+  "鐵掌力士",
+  "月石",
+  "太陽岩",
+  "利歐路",
+  "超級路卡利歐ex",
+  "不良蛙",
+  "毒骷蛙",
+  "瑪夏多",
+  "巨石丁",
+  "鹽石寶",
+  "鹽石壘",
+  "鹽石巨靈",
+  "鐵螯龍蝦",
+  "超級阿勃梭魯ex",
+  "花岩怪",
+  "伊裴爾塔爾",
+  "偷兒狐",
+  "狐大盜",
+  "滋汁鼴",
+  "塗標客",
+  "大鋼蛇",
+  "超級大嘴娃ex",
+  "帝牙盧卡",
+  "小鍛匠",
+  "巧鍛匠",
+  "巨鍛匠",
+  "賽富豪",
+  "烈雀",
+  "大嘴雀",
+  "大奶罐",
+  "貓鼬少",
+  "貓鼬探長",
+  "鐵之防禦強化",
+  "力量蛋白飲",
+  "戰鬥鑼",
+  "除蟲噴霧",
+  "馬志士的交易",
+  "莉莉艾的決意",
+  "險惡廢墟",
+  "夜間擔架",
+  "氣球",
+  "蔓藤怪",
+  "巨蔓藤",
+  "菊草葉",
+  "月桂葉",
+  "大竺葵",
+  "壺壺",
+  "土居忍士",
+  "鐵面忍者",
+  "破破舵輪",
+  "小獅獅",
+  "火炎獅",
+  "燒火蚣",
+  "焚焰蚣",
+  "古玉魚",
+  "巨翅飛魚",
+  "蓋歐卡",
+  "雪笠怪",
+  "超級暴雪王ex",
+  "鐵臂槍蝦",
+  "鋼炮臂蝦",
+  "淚眼蜥",
+  "變澀蜥",
+  "千面避役",
+  "雪吞蟲",
+  "雪絨蛾",
+  "冰砌鵝",
+  "小磁怪",
+  "三合一磁怪",
+  "自爆磁怪",
+  "雷公",
+  "落雷獸",
+  "超級雷電獸ex",
+  "帕奇利茲",
+  "傘電蜥",
+  "光電傘蜥",
+  "凱西",
+  "勇基拉",
+  "胡地",
+  "迷唇姐",
+  "拉魯拉絲",
+  "奇魯莉安",
+  "超級沙奈朵ex",
+  "脫殼忍者",
+  "跳跳豬",
+  "噗噗豬",
+  "哲爾尼亞斯",
+  "墓仔狗",
+  "墓揚犬",
+  "超級拉帝亞斯ex",
+  "拉帝歐斯",
+  "超級袋獸ex",
+  "信使鳥",
+  "捲捲耳",
+  "長耳兔",
+  "童偶熊",
+  "穿著熊",
+  "奇異時鐘",
+  "超級信號",
+  "阿塞蘿拉的惡作劇",
+  "滿充的體貼",
+  "活力森林",
+  "衝浪海灘",
+  "神秘花園",
+  "好友寶芬",
+  "神奇糖果",
+  "走路草",
+  "臭臭花",
+  "霸王花",
+  "超級赫拉克羅斯ex",
+  "蓮葉童子",
+  "蓮帽小童",
+  "樂天河童",
+  "蓋諾賽克特",
+  "豆蟋蟀",
+  "烈腿蝗",
+  "小火龍",
+  "火恐龍",
+  "超級噴火龍Xex",
+  "火焰鳥",
+  "火紅不倒翁",
+  "達摩狒狒",
+  "萊希拉姆",
+  "花舞鳥ex",
+  "炭小侍",
+  "蒼炎刃鬼",
+  "小海獅",
+  "白海獅",
+  "小山豬",
+  "長毛豬",
+  "象牙豬",
+  "水君",
+  "波加曼",
+  "波皇子",
+  "洛托姆ex",
+  "來電汪",
+  "逐電犬",
+  "布撥",
+  "布土撥",
+  "巴布土撥",
+  "夢妖",
+  "夢妖魔ex",
+  "木棉球",
+  "風妖精",
+  "蒼響",
+  "納噬草",
+  "怖納噬草",
+  "帕底亞 肯泰羅",
+  "天蠍",
+  "天蠍王",
+  "大顎蟻",
+  "超音波幼蟲",
+  "沙漠蜻蜓",
+  "狃拉",
+  "瑪狃拉",
+  "利牙魚",
+  "超級巨牙鯊ex",
+  "飯匙蛇",
+  "黑眼鱷",
+  "混混鱷",
+  "流氓鱷",
+  "毒電嬰",
+  "顫弦蠑螈",
+  "帝王拿波ex",
+  "銅鏡怪",
+  "青銅鐘",
+  "托戈德瑪爾",
+  "鋁鋼龍",
+  "鋁鋼橋龍",
+  "胖丁",
+  "胖可丁",
+  "長尾怪手",
+  "雙尾怪手",
+  "圖圖犬",
+  "蛇紋熊",
+  "直衝熊",
+  "超級長耳兔ex",
+  "超大冰淇淋",
+  "高溫燃燒器",
+  "神聖護符",
+  "越橘的一步棋",
+  "小光",
+  "吹火人",
+  "對戰圓形競技場",
+  "暈眩山谷",
+  "寶可夢交替",
+  "龐克頭盔",
+  "燃火能量"
+ ],
+ "moves_tw": [
+  "束縛",
+  "飛葉快刀",
+  "日光轉移",
+  "叢林拋擲",
+  "果實盈滿",
+  "防守壓制",
+  "木之重壓",
+  "時間輪轉",
+  "日光刀",
+  "小憩",
+  "種子炸彈",
+  "拍擊",
+  "踢倒",
+  "陣風返",
+  "蠱惑",
+  "踩",
+  "烈焰",
+  "靈怪變化",
+  "呼朋引伴",
+  "火焰",
+  "炙燒",
+  "火山流星",
+  "灼熱",
+  "逆火",
+  "踹",
+  "跳踢",
+  "瞬間爆發力",
+  "閃焰渦輪",
+  "夾住",
+  "猛撞",
+  "巴掌",
+  "豎爪",
+  "擲泥",
+  "潑沙",
+  "泥巴射擊",
+  "綁緊",
+  "怪力",
+  "叩叩打擊",
+  "推擊",
+  "正面對決",
+  "大力捕捉器",
+  "狂野壓制",
+  "月光循環",
+  "力量寶石",
+  "宇宙光束",
+  "加速突刺",
+  "波動突刺",
+  "超級勇氣",
+  "掌擊",
+  "突擊",
+  "暗影側踢",
+  "岩石踢",
+  "潛力",
+  "衝撞",
+  "岩石投擲",
+  "力之鹽",
+  "頭突",
+  "反撲剪",
+  "死亡終局",
+  "惡之鉤爪",
+  "怨恨旋渦",
+  "崩山",
+  "緊抓",
+  "黑暗羽毛",
+  "暗之牙",
+  "貪慾狩獵",
+  "漆黑之牙",
+  "毒擊",
+  "奇跡作畫",
+  "歡迎之尾",
+  "火箭頭錘",
+  "貪心",
+  "大啃咬",
+  "光束",
+  "時間爆炸",
+  "敲擊",
+  "臨場之錘",
+  "打擊",
+  "大橫掃",
+  "抓到飽",
+  "高速攻擊",
+  "啄食",
+  "機關槍鑽",
+  "飽腹鮮奶",
+  "撞擊",
+  "呼喚",
+  "咬",
+  "蒐證",
+  "咬住",
+  "毒粉",
+  "鉤住",
+  "吸取",
+  "肌力鞭打",
+  "推倒",
+  "繁茂",
+  "日光束",
+  "發酵果汁",
+  "滾動",
+  "抓",
+  "脫殼",
+  "急速折返",
+  "大地能量",
+  "威嚇之牙",
+  "灼燒",
+  "緊束粉碎",
+  "高溫爬蟲",
+  "燒灼大地",
+  "攀瀑",
+  "逆流",
+  "漩渦波",
+  "雪花冰",
+  "山崩之錘",
+  "冰霜屏障",
+  "飛濺",
+  "返回重載",
+  "水之發射器",
+  "偷襲",
+  "二連撞",
+  "擊斃",
+  "水射擊",
+  "躲藏",
+  "冰凍羽擊",
+  "嚴寒頭錘",
+  "電擊",
+  "衝天電光",
+  "閃光伏特",
+  "電氣墜落",
+  "電流攻擊",
+  "閃光射線",
+  "狂暴噴射",
+  "麻痺門牙",
+  "雙重抓",
+  "閃光彈",
+  "伏特頭擊",
+  "瞬間移動攻擊",
+  "精神抽出",
+  "超念力",
+  "手之力量",
+  "精神強念",
+  "頭錘",
+  "呼喚信號",
+  "精神射擊",
+  "盈溢祈願",
+  "超級交響樂",
+  "脆弱蛻殼",
+  "傷害律動",
+  "三重旋轉",
+  "能量舞步",
+  "‌念動彈",
+  "大地之門",
+  "光明角擊",
+  "恐怖啃咬",
+  "狡兔三窟",
+  "幻想脈衝",
+  "潔淨支援",
+  "龍爪",
+  "使者衝刺",
+  "機關槍合擊",
+  "急速之禮",
+  "重摑",
+  "撒嬌",
+  "跳接",
+  "魯莽踢",
+  "迴轉踢",
+  "活蹦亂跳",
+  "拳骨",
+  "必殺金勾臂",
+  "灑口水",
+  "花粉炸彈",
+  "活潑鮮花",
+  "重裝角擊",
+  "推山",
+  "超級吸取",
+  "激動治癒",
+  "撞倒",
+  "昆蟲加農炮",
+  "躍動",
+  "跳躍射擊",
+  "一身輕",
+  "火種",
+  "吐火",
+  "烈獄狂火X",
+  "鬥志之翼",
+  "火炎球",
+  "燃燒閃焰",
+  "激動渦輪",
+  "火焰之翼",
+  "集力",
+  "劈打",
+  "煉獄斬",
+  "泡沫吸取",
+  "厚脂肪",
+  "摔打",
+  "上衝",
+  "冰霜粉碎",
+  "摧毀",
+  "暴雪刀鋒",
+  "水晶墜落",
+  "朋友呼喚",
+  "啄",
+  "瞄準俯衝",
+  "多重轉接",
+  "十萬伏特",
+  "嬉鬧",
+  "電氣狂奔",
+  "叫聲",
+  "小電氣",
+  "麻麻拳",
+  "怒氣拳",
+  "咒怨一下",
+  "漩渦言靈",
+  "六之魔法",
+  "治癒棉絮",
+  "界限破壞",
+  "悄聲加害",
+  "恐慌牢籠",
+  "憤怒猛撞",
+  "捨身衝撞",
+  "毒陣",
+  "二連頭錘",
+  "超震動",
+  "沙之羽擊",
+  "利刃之風",
+  "報應爪",
+  "居合斬",
+  "貪心之牙",
+  "飢渴下巴",
+  "激動力量",
+  "後踢",
+  "復仇獠牙",
+  "調皮踢",
+  "惡棍衝天",
+  "皇帝之勢",
+  "鐵羽毛",
+  "鐵壁",
+  "三重抽出",
+  "道具擊落",
+  "尋找朋友",
+  "破壞光線",
+  "塗層攻擊",
+  "滾球",
+  "輪唱",
+  "地球上投",
+  "驚嚇",
+  "雙尾",
+  "能量寫生",
+  "激動衝刺",
+  "劈開",
+  "雀躍",
+  "踢",
+  "疾風直撞",
+  "跳躍扣殺"
+ ],
+ "chs_speculative": true
+}

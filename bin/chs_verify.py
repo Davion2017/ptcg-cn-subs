@@ -16,10 +16,16 @@ import chs
 CACHE = CONFIG / "chs_verified.json"
 
 
-def _pool(idx):
+def _pool(idx, mega=False):
     pool = set(idx.get("cn_cards", [])) | set(idx.get("cn_moves", []))
     for names in idx.get("set_cn", {}).values():
         pool.update(names)
+    # Only for decklists that actually contain Mega-era cards: the 简中 dataset
+    # has no printing of those, so the model may return a 繁中-derived
+    # speculative name. Adding them for an ordinary deck would let the model
+    # pick a guess (好友宝芬) over the real official name (友好宝芬).
+    if mega:
+        pool.update(idx.get("mega_cn", []))
     return {p for p in pool if p and "★" not in p}
 
 
@@ -75,12 +81,14 @@ def _ask(backend, en, pool_sorted):
 def resolve(description, force=False):
     """EN name -> verified official CN name, for every decklist card."""
     idx = chs.load()
-    pool = _pool(idx)
+    lines = chs.deck_lines(description)
+    mega = any(d["code"].upper() in chs.MEGA_CODES for d in lines)
+    pool = _pool(idx, mega=mega)
     pool_sorted = sorted(pool)
     cache = _cache()
     terms, unverified = {}, []
 
-    for d in chs.deck_lines(description):
+    for d in lines:
         en = d["en"]
         zh = chs.official_name(en, d["code"], d["num"], idx)
         if zh:

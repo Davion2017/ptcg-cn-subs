@@ -11,16 +11,27 @@ names, and use those as authoritative terms during translation, then verify
 the finished subtitle against them.
 """
 import json, re, difflib
-from common import DATA
+from common import DATA, CONFIG
 
 INDEX = DATA / "chs" / "chs_index.json"
+# 繁中 fallback for the Mega era: 简中官方数据集还没有这些弹，先用繁中官方名
+# 加一个推測的简中名顶上。详见 bin/build_mega_tw_index.py。
+MEGA_INDEX = DATA / "chs" / "mega_tw_index.json"
+MEGA_OVERRIDES = CONFIG / "mega_tw_overrides.json"
 
 SETMAP = {
     "SVI": "sv01", "PAL": "sv02", "OBF": "sv03", "MEW": "sv03.5",
     "PAR": "sv04", "PAF": "sv04.5", "TEF": "sv05", "TWM": "sv06",
     "SFA": "sv06.5", "SCR": "sv07", "SSP": "sv08", "PRE": "sv08.5",
     "JTG": "sv09", "DRI": "sv10", "BLK": "sv10.5b", "WHT": "sv10.5w",
+    # Mega era: no 简中 printing yet, so these resolve through the 繁中 index
+    "MEG": "M1", "PFL": "M2",
 }
+
+# Decklist set codes that belong to the Mega era (M1L/M1S/M2 printings).
+# Only these may fall back to the 繁中-derived names — a Trainer that merely
+# shares an English name with a Mega card must still get its official 简中 name.
+MEGA_CODES = {"MEG", "PFL", "M1L", "M1S", "M2", "M1", "M2A"}
 
 # English form / owner words -> the Chinese wording the CN printing uses
 QUALIFIERS = [
@@ -47,6 +58,73 @@ ROTOM = {
 _cache = {}
 
 
+def use_mega_fallback():
+    """settings.json -> chs.use_mega_fallback, default True."""
+    try:
+        from common import load_settings
+        return bool(load_settings().get("chs", {}).get("use_mega_fallback", True))
+    except Exception:
+        return True
+
+
+def _load_mega(idx):
+    """Merge the 繁中 Mega-era index into the candidate pools.
+
+    The 简中 dataset stops before the Mega sets, so nothing here can be official.
+    Names land in their own keys (mega_cn / mega_en) rather than cn_cards so the
+    "answer must be literally in the official pool" check keeps its meaning;
+    chs_verify opts into them explicitly. config/mega_tw_overrides.json holds
+    hand-confirmed 简中 mappings and wins over the machine guess.
+    """
+    if not (MEGA_INDEX.exists() and use_mega_fallback()):
+        idx["mega_en"] = {}
+        return idx
+
+    try:
+        mega = json.loads(MEGA_INDEX.read_text(encoding="utf-8"))
+    except Exception as e:
+        from common import log
+        log(f"[chs] mega_tw_index unreadable: {e}")
+        idx["mega_en"] = {}
+        return idx
+
+    overrides = {}
+    if MEGA_OVERRIDES.exists():
+        try:
+            overrides = json.loads(MEGA_OVERRIDES.read_text(encoding="utf-8"))
+        except Exception as e:
+            from common import log
+            log(f"[chs] mega_tw_overrides unreadable: {e}")
+
+    by_en, cn_names, tw_names = {}, [], []
+    for key, c in (mega.get("cards") or {}).items():
+        tw = (c.get("tw") or "").strip()
+        chs = (overrides.get(c.get("en") or "") or overrides.get(tw)
+               or c.get("chs") or "").strip()
+        if tw:
+            tw_names.append(tw)
+        if chs:
+            cn_names.append(chs)
+        en = (c.get("en") or "").strip()
+        if en and chs:
+            rec = {"chs": chs, "tw": tw, "set": c.get("set"),
+                   "number": c.get("number"),
+                   "official": bool(overrides.get(en) or overrides.get(tw))}
+            by_en.setdefault(en.lower(), rec)
+            # decklists sometimes carry the plain species while the print is ex
+            if en.lower().endswith(" ex"):
+                by_en.setdefault(en.lower()[:-3].strip(), rec)
+    by_en.update({k.lower(): {"chs": v, "tw": "", "set": None, "number": None,
+                             "official": True}
+                  for k, v in overrides.items() if isinstance(v, str)})
+
+    idx["mega_en"] = by_en
+    idx["mega_cn"] = sorted(set(cn_names) - set(idx.get("cn_cards") or []))
+    idx["mega_tw"] = sorted(set(tw_names))
+    idx["mega_speculative"] = True
+    return idx
+
+
 def load():
     if "i" not in _cache:
         _cache["i"] = (json.loads(INDEX.read_text(encoding="utf-8"))
@@ -54,6 +132,7 @@ def load():
     else:
         return _cache["i"]
     idx = _cache["i"]
+    _load_mega(idx)
     idx.setdefault("sets", {}); idx.setdefault("en_to_zh", {})
     idx.setdefault("cn_cards", []); idx.setdefault("cn_moves", [])
     idx.setdefault("dex", {}); idx.setdefault("set_cn", {})
@@ -166,7 +245,16 @@ def official_name(en, code, num, idx=None):
             return species + " " + want + ("ex" if is_ex else "")
         return best
     # 3) name map built from dex matching
-    return idx.get("en_to_zh", {}).get(en)
+    zh = idx.get("en_to_zh", {}).get(en)
+    if zh:
+        return zh
+    # 4) Mega era: no 简中 printing exists yet, use the 繁中-derived guess.
+    #    Gated on the set code so an existing 简中 printing always wins.
+    if code and code.upper() in MEGA_CODES:
+        mega = idx.get("mega_en", {}).get(en.strip().lower())
+        if mega:
+            return mega["chs"]
+    return None
 
 
 def deck_terms(description, idx=None):

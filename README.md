@@ -158,6 +158,29 @@ python bin/70_upload.py <videoId> --dry-run
 | `config/aliases.json` | ASR 听错的卡名 → 正确英文名 |
 | `config/cleanup.json` | 翻译后清洗规则 |
 | `config/batch1.json` | 批量清单 |
+| `config/mega_tw_overrides.json` | Mega 系列手工确认的简中名（优先于推测名） |
+| `data/chs/mega_tw_index.json` | M1L/M1S/M2 繁中卡表索引（自动生成） |
+
+### Mega 系列（简中还没出）
+
+简中官方数据集只到黑白（BLK/WHT），Mega 系列一张都没有。为了不卡住搬运，
+`data/chs/mega_tw_index.json` 存了 M1L / M1S / M2 三弹的**繁中官方卡名**，
+外加一列**机器推测的简中名**（繁转简 + 术语映射，能对上官方词干的优先用官方写法）。
+
+重新抓取/重建：
+
+```bash
+python bin/build_mega_tw_index.py     # 抓繁中站 + tcgdex，写索引和对照表
+python tests/test_mega_tw.py          # 校验索引和兜底逻辑
+```
+
+- 对照表：`outputs/mega-卡表繁中对照.md`（每弹一节，卡号 / 繁中 / 英文 / 推测简中）
+- `bin/chs.py` 的 `load()` 会把它并进候选池；`official_name()` 只在
+  **卡表的系列码属于 Mega 时代**（`MEG` / `PFL` / `M1L` / `M1S` / `M2`）时才用推测名，
+  已有简中印刷的卡永远走官方名。
+- 开关：`config/settings.json` 里 `"chs": {"use_mega_fallback": false}` 可整体关掉。
+- **推测名不是官方名**，简中正式发售前不要写进字幕当官方译名；人工确认过的填
+  `config/mega_tw_overrides.json`（英文名 → 确认后的简中名）。
 
 ### 维护 `aliases.json`（重要）
 

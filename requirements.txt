@@ -6,3 +6,7 @@ mlx-whisper>=0.4.0
 bilibili-api-python>=17.4.0
 curl_cffi>=0.7.0
 aiohttp>=3.9.0
+
+# Mega 系列繁中卡表（bin/build_mega_tw_index.py）：繁转简 + 卡图比对
+opencc-python-reimplemented>=0.1.7
+pillow>=10.0.0
