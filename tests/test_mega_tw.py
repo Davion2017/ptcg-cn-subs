@@ -74,6 +74,17 @@ def main():
     got = chs.official_name("Buddy-Buddy Poffin", "TEF", "144", idx)
     check("TEF Poffin keeps official name", got != "好友宝芬", f"got {got!r}")
 
+    # A card that 简中 already prints under its own name must not be answered
+    # with the Mega-era 繁中 wording just because it also got a MEG reprint.
+    got = chs.official_name("Lillie's Determination", "MEG", "119", idx)
+    check("MEG Lillie keeps 简中 official name", got == "莉莉艾的决心", f"got {got!r}")
+
+    # Multi-variant species: the dex entry lists 厄诡椪 水井面具 / 础石面具 ...
+    # and the "ex" printing of every variant but one used to be dropped.
+    got = chs.official_name("Cornerstone Mask Ogerpon ex", "TWM", "112", idx)
+    check("mask Ogerpon keeps its ex suffix",
+          got == "厄诡椪 础石面具ex", f"got {got!r}")
+
     print("fallback switch")
     settings_p = ROOT / "config/settings.json"
     original = settings_p.read_text(encoding="utf-8")

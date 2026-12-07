@@ -144,12 +144,17 @@ def load():
     allnames.update(idx.get("cn_cards", []))
     cands = idx.setdefault("dex_candidates", {})
     for dex, lst in list(cands.items()):
-        base = min(lst, key=len)
-        stem = base[:-2] if base.endswith("ex") else base
-        if not stem:
-            continue
+        # One stem per distinct printing: a species with mask/qualifier
+        # variants (厄诡椪 水井面具 / 础石面具) has several, and taking only
+        # the shortest drops the "*ex" printing of every other variant.
+        stems = set()
+        for name in lst:
+            stems.add(name[:-2] if name.endswith("ex") else name)
+        stems = {s for s in stems if s}
         for n in allnames:
-            if n != stem and n.startswith(stem) and n not in lst:
+            if n in lst:
+                continue
+            if any(n.startswith(s) for s in stems):
                 lst.append(n)
     # lowercase EN name -> dex, tolerant of a missing/bogus "ex" suffix
     en2dex = {}
@@ -243,6 +248,12 @@ def official_name(en, code, num, idx=None):
             species = min(cands, key=len).replace("ex", "").strip()
             is_ex = bool(re.search(r"\bex\b", en.lower()))
             return species + " " + want + ("ex" if is_ex else "")
+        # The dex entry may only carry the plain printing (厄诡椪 础石面具)
+        # while the decklist says "ex"; never hand back a downgraded name if
+        # the dataset has the ex printing of that same variant.
+        if re.search(r"\bex\b", en.lower()) and not best.endswith("ex"):
+            if best + "ex" in cands:
+                best += "ex"
         return best
     # 3) name map built from dex matching
     zh = idx.get("en_to_zh", {}).get(en)
