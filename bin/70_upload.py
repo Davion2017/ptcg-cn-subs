@@ -100,7 +100,7 @@ async def do_upload(video_id, tid=DEFAULT_TID, dry_run=False):
     log(f"[upload] 完成: {json.dumps(result, ensure_ascii=False)}")
     (d / "upload_result.json").write_text(
         json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    return result
+
 
 
 if __name__ == "__main__":

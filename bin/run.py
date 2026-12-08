@@ -35,6 +35,9 @@ STAGES = [
     ("50", "50_render.py"),
     ("60", "60_meta.py"),
     ("70", "70_upload.py"),
+    # 72 posts the original English decklist as a comment and pins it, so the
+    # people who always ask "求卡表" find it at the top.
+    ("72", "72_post_decklist.py"),
 ]
 
 
